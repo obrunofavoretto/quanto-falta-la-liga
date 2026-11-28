@@ -1,7 +1,7 @@
 {
   "league": "esp-la-liga",
   "season": 2026,
-  "fetchedAt": "2026-11-28T13:57:39.402227+00:00",
+  "fetchedAt": "2026-11-28T21:36:42.008308+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_La_Liga",
   "license": "CC BY-SA 4.0",
   "teams": [
@@ -28,6 +28,28 @@
       }
     },
     {
+      "id": 3542330727,
+      "name": "Atlético Madrid",
+      "home": {
+        "played": 6,
+        "points": 13,
+        "wins": 4,
+        "draws": 1,
+        "losses": 1,
+        "goalsFor": 12,
+        "goalsAgainst": 5
+      },
+      "away": {
+        "played": 8,
+        "points": 21,
+        "wins": 7,
+        "draws": 0,
+        "losses": 1,
+        "goalsFor": 17,
+        "goalsAgainst": 7
+      }
+    },
+    {
       "id": 2898690600,
       "name": "Real Madrid",
       "home": {
@@ -50,38 +72,16 @@
       }
     },
     {
-      "id": 3542330727,
-      "name": "Atlético Madrid",
-      "home": {
-        "played": 6,
-        "points": 13,
-        "wins": 4,
-        "draws": 1,
-        "losses": 1,
-        "goalsFor": 12,
-        "goalsAgainst": 5
-      },
-      "away": {
-        "played": 7,
-        "points": 18,
-        "wins": 6,
-        "draws": 0,
-        "losses": 1,
-        "goalsFor": 14,
-        "goalsAgainst": 5
-      }
-    },
-    {
       "id": 3843095170,
       "name": "Real Betis",
       "home": {
-        "played": 6,
+        "played": 7,
         "points": 15,
         "wins": 5,
         "draws": 0,
-        "losses": 1,
+        "losses": 2,
         "goalsFor": 12,
-        "goalsAgainst": 8
+        "goalsAgainst": 9
       },
       "away": {
         "played": 7,
@@ -138,6 +138,28 @@
       }
     },
     {
+      "id": 3327815286,
+      "name": "Athletic Bilbao",
+      "home": {
+        "played": 7,
+        "points": 11,
+        "wins": 3,
+        "draws": 2,
+        "losses": 2,
+        "goalsFor": 11,
+        "goalsAgainst": 6
+      },
+      "away": {
+        "played": 6,
+        "points": 8,
+        "wins": 2,
+        "draws": 2,
+        "losses": 2,
+        "goalsFor": 8,
+        "goalsAgainst": 9
+      }
+    },
+    {
       "id": 1563710680,
       "name": "Sevilla",
       "home": {
@@ -157,28 +179,6 @@
         "losses": 2,
         "goalsFor": 10,
         "goalsAgainst": 12
-      }
-    },
-    {
-      "id": 3327815286,
-      "name": "Athletic Bilbao",
-      "home": {
-        "played": 7,
-        "points": 11,
-        "wins": 3,
-        "draws": 2,
-        "losses": 2,
-        "goalsFor": 11,
-        "goalsAgainst": 6
-      },
-      "away": {
-        "played": 5,
-        "points": 5,
-        "wins": 1,
-        "draws": 2,
-        "losses": 2,
-        "goalsFor": 4,
-        "goalsAgainst": 6
       }
     },
     {
@@ -270,6 +270,28 @@
       }
     },
     {
+      "id": 3479518012,
+      "name": "Rayo Vallecano",
+      "home": {
+        "played": 6,
+        "points": 10,
+        "wins": 3,
+        "draws": 1,
+        "losses": 2,
+        "goalsFor": 9,
+        "goalsAgainst": 8
+      },
+      "away": {
+        "played": 7,
+        "points": 5,
+        "wins": 1,
+        "draws": 2,
+        "losses": 4,
+        "goalsFor": 7,
+        "goalsAgainst": 14
+      }
+    },
+    {
       "id": 2721363159,
       "name": "Osasuna",
       "home": {
@@ -336,28 +358,6 @@
       }
     },
     {
-      "id": 3479518012,
-      "name": "Rayo Vallecano",
-      "home": {
-        "played": 6,
-        "points": 10,
-        "wins": 3,
-        "draws": 1,
-        "losses": 2,
-        "goalsFor": 9,
-        "goalsAgainst": 8
-      },
-      "away": {
-        "played": 6,
-        "points": 2,
-        "wins": 0,
-        "draws": 2,
-        "losses": 4,
-        "goalsFor": 6,
-        "goalsAgainst": 14
-      }
-    },
-    {
       "id": 2259635026,
       "name": "Valencia",
       "home": {
@@ -405,13 +405,13 @@
       "id": 1083761366,
       "name": "Elche",
       "home": {
-        "played": 6,
+        "played": 7,
         "points": 1,
         "wins": 0,
         "draws": 1,
-        "losses": 5,
-        "goalsFor": 4,
-        "goalsAgainst": 14
+        "losses": 6,
+        "goalsFor": 6,
+        "goalsAgainst": 17
       },
       "away": {
         "played": 7,
@@ -427,13 +427,13 @@
       "id": 1801350210,
       "name": "Málaga",
       "home": {
-        "played": 6,
+        "played": 7,
         "points": 3,
         "wins": 0,
         "draws": 3,
-        "losses": 3,
-        "goalsFor": 6,
-        "goalsAgainst": 12
+        "losses": 4,
+        "goalsFor": 9,
+        "goalsAgainst": 16
       },
       "away": {
         "played": 7,

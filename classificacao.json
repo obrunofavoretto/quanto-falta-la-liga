@@ -1,7 +1,7 @@
 {
   "league": "esp-la-liga",
   "season": 2026,
-  "fetchedAt": "2026-11-28T13:57:39.402227+00:00",
+  "fetchedAt": "2026-11-28T21:36:42.008308+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_La_Liga",
   "license": "CC BY-SA 4.0",
   "source": "Wikipédia — colaboradores do artigo",
@@ -18,32 +18,32 @@
       "sourceId": "83"
     },
     {
+      "id": 3542330727,
+      "name": "Atlético Madrid",
+      "points": 34,
+      "played": 14,
+      "goalsFor": 29,
+      "goalsAgainst": 12,
+      "position": 2,
+      "sourceId": "1068"
+    },
+    {
       "id": 2898690600,
       "name": "Real Madrid",
       "points": 33,
       "played": 13,
       "goalsFor": 33,
       "goalsAgainst": 11,
-      "position": 2,
-      "sourceId": "86"
-    },
-    {
-      "id": 3542330727,
-      "name": "Atlético Madrid",
-      "points": 31,
-      "played": 13,
-      "goalsFor": 26,
-      "goalsAgainst": 10,
       "position": 3,
-      "sourceId": "1068"
+      "sourceId": "86"
     },
     {
       "id": 3843095170,
       "name": "Real Betis",
       "points": 27,
-      "played": 13,
+      "played": 14,
       "goalsFor": 21,
-      "goalsAgainst": 16,
+      "goalsAgainst": 17,
       "position": 4,
       "sourceId": "244"
     },
@@ -68,24 +68,24 @@
       "sourceId": "87"
     },
     {
+      "id": 3327815286,
+      "name": "Athletic Bilbao",
+      "points": 19,
+      "played": 13,
+      "goalsFor": 19,
+      "goalsAgainst": 15,
+      "position": 7,
+      "sourceId": "93"
+    },
+    {
       "id": 1563710680,
       "name": "Sevilla",
       "points": 19,
       "played": 13,
       "goalsFor": 18,
       "goalsAgainst": 20,
-      "position": 7,
-      "sourceId": "243"
-    },
-    {
-      "id": 3327815286,
-      "name": "Athletic Bilbao",
-      "points": 16,
-      "played": 12,
-      "goalsFor": 15,
-      "goalsAgainst": 12,
       "position": 8,
-      "sourceId": "93"
+      "sourceId": "243"
     },
     {
       "id": 137796659,
@@ -128,13 +128,23 @@
       "sourceId": "90"
     },
     {
+      "id": 3479518012,
+      "name": "Rayo Vallecano",
+      "points": 15,
+      "played": 13,
+      "goalsFor": 16,
+      "goalsAgainst": 22,
+      "position": 13,
+      "sourceId": "101"
+    },
+    {
       "id": 2721363159,
       "name": "Osasuna",
       "points": 15,
       "played": 13,
       "goalsFor": 13,
       "goalsAgainst": 23,
-      "position": 13,
+      "position": 14,
       "sourceId": "97"
     },
     {
@@ -144,7 +154,7 @@
       "played": 13,
       "goalsFor": 11,
       "goalsAgainst": 12,
-      "position": 14,
+      "position": 15,
       "sourceId": "85"
     },
     {
@@ -154,18 +164,8 @@
       "played": 14,
       "goalsFor": 18,
       "goalsAgainst": 25,
-      "position": 15,
-      "sourceId": "1538"
-    },
-    {
-      "id": 3479518012,
-      "name": "Rayo Vallecano",
-      "points": 12,
-      "played": 12,
-      "goalsFor": 15,
-      "goalsAgainst": 22,
       "position": 16,
-      "sourceId": "101"
+      "sourceId": "1538"
     },
     {
       "id": 2259635026,
@@ -191,9 +191,9 @@
       "id": 1083761366,
       "name": "Elche",
       "points": 11,
-      "played": 13,
-      "goalsFor": 15,
-      "goalsAgainst": 21,
+      "played": 14,
+      "goalsFor": 17,
+      "goalsAgainst": 24,
       "position": 19,
       "sourceId": "3751"
     },
@@ -201,9 +201,9 @@
       "id": 1801350210,
       "name": "Málaga",
       "points": 5,
-      "played": 13,
-      "goalsFor": 9,
-      "goalsAgainst": 24,
+      "played": 14,
+      "goalsFor": 12,
+      "goalsAgainst": 28,
       "position": 20,
       "sourceId": "99"
     }
