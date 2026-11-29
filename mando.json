@@ -1,7 +1,7 @@
 {
   "league": "esp-la-liga",
   "season": 2026,
-  "fetchedAt": "2026-11-28T21:36:42.008308+00:00",
+  "fetchedAt": "2026-11-29T02:53:56.455738+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_La_Liga",
   "license": "CC BY-SA 4.0",
   "teams": [
@@ -53,13 +53,13 @@
       "id": 2898690600,
       "name": "Real Madrid",
       "home": {
-        "played": 6,
+        "played": 7,
         "points": 18,
         "wins": 6,
         "draws": 0,
-        "losses": 0,
-        "goalsFor": 19,
-        "goalsAgainst": 4
+        "losses": 1,
+        "goalsFor": 20,
+        "goalsAgainst": 6
       },
       "away": {
         "played": 7,
@@ -160,6 +160,28 @@
       }
     },
     {
+      "id": 137796659,
+      "name": "Alavés",
+      "home": {
+        "played": 7,
+        "points": 13,
+        "wins": 4,
+        "draws": 1,
+        "losses": 2,
+        "goalsFor": 14,
+        "goalsAgainst": 7
+      },
+      "away": {
+        "played": 7,
+        "points": 6,
+        "wins": 1,
+        "draws": 3,
+        "losses": 3,
+        "goalsFor": 6,
+        "goalsAgainst": 12
+      }
+    },
+    {
       "id": 1563710680,
       "name": "Sevilla",
       "home": {
@@ -179,28 +201,6 @@
         "losses": 2,
         "goalsFor": 10,
         "goalsAgainst": 12
-      }
-    },
-    {
-      "id": 137796659,
-      "name": "Alavés",
-      "home": {
-        "played": 7,
-        "points": 13,
-        "wins": 4,
-        "draws": 1,
-        "losses": 2,
-        "goalsFor": 14,
-        "goalsAgainst": 7
-      },
-      "away": {
-        "played": 6,
-        "points": 3,
-        "wins": 0,
-        "draws": 3,
-        "losses": 3,
-        "goalsFor": 4,
-        "goalsAgainst": 11
       }
     },
     {

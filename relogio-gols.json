@@ -1,7 +1,7 @@
 {
   "league": "esp-la-liga",
   "season": 2026,
-  "fetchedAt": "2026-11-28T21:36:42.008308+00:00",
+  "fetchedAt": "2026-11-29T02:53:56.455738+00:00",
   "sourceUrl": "https://www.espn.com/soccer/league/_/name/esp.1",
   "license": "CC BY-SA 4.0",
   "source": "ESPN + Wikipedia",
@@ -32,7 +32,7 @@
       "id": 2898690600,
       "name": "Real Madrid",
       "sourceId": "86",
-      "completed": 13
+      "completed": 14
     },
     {
       "id": 3843095170,
@@ -59,15 +59,15 @@
       "completed": 13
     },
     {
-      "id": 1563710680,
-      "name": "Sevilla",
-      "sourceId": "243",
-      "completed": 13
-    },
-    {
       "id": 137796659,
       "name": "Alavés",
       "sourceId": "96",
+      "completed": 14
+    },
+    {
+      "id": 1563710680,
+      "name": "Sevilla",
+      "sourceId": "243",
       "completed": 13
     },
     {
@@ -3661,8 +3661,35 @@
       ],
       "firstScorer": 3542330727,
       "firstGoalStatus": "known"
+    },
+    {
+      "id": "401882789",
+      "date": "2026-11-28T20:00Z",
+      "home": 2898690600,
+      "away": 137796659,
+      "hg": 1,
+      "ag": 2,
+      "goals": [
+        {
+          "team": 137796659,
+          "minute": "22",
+          "bin": 1
+        },
+        {
+          "team": 137796659,
+          "minute": "61",
+          "bin": 5
+        },
+        {
+          "team": 2898690600,
+          "minute": "69",
+          "bin": 5
+        }
+      ],
+      "firstScorer": 137796659,
+      "firstGoalStatus": "known"
     }
   ],
-  "completedMatches": 133,
+  "completedMatches": 134,
   "excluded": []
 }

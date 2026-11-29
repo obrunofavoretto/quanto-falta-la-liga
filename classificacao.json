@@ -1,7 +1,7 @@
 {
   "league": "esp-la-liga",
   "season": 2026,
-  "fetchedAt": "2026-11-28T21:36:42.008308+00:00",
+  "fetchedAt": "2026-11-29T02:53:56.455738+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_La_Liga",
   "license": "CC BY-SA 4.0",
   "source": "Wikipédia — colaboradores do artigo",
@@ -31,9 +31,9 @@
       "id": 2898690600,
       "name": "Real Madrid",
       "points": 33,
-      "played": 13,
-      "goalsFor": 33,
-      "goalsAgainst": 11,
+      "played": 14,
+      "goalsFor": 34,
+      "goalsAgainst": 13,
       "position": 3,
       "sourceId": "86"
     },
@@ -78,24 +78,24 @@
       "sourceId": "93"
     },
     {
+      "id": 137796659,
+      "name": "Alavés",
+      "points": 19,
+      "played": 14,
+      "goalsFor": 20,
+      "goalsAgainst": 19,
+      "position": 8,
+      "sourceId": "96"
+    },
+    {
       "id": 1563710680,
       "name": "Sevilla",
       "points": 19,
       "played": 13,
       "goalsFor": 18,
       "goalsAgainst": 20,
-      "position": 8,
-      "sourceId": "243"
-    },
-    {
-      "id": 137796659,
-      "name": "Alavés",
-      "points": 16,
-      "played": 13,
-      "goalsFor": 18,
-      "goalsAgainst": 18,
       "position": 9,
-      "sourceId": "96"
+      "sourceId": "243"
     },
     {
       "id": 4076848127,
