@@ -1,6 +1,212 @@
 {
   "current": {
     "date": "2026-11-29",
+    "fetchedAt": "2026-11-29T20:07:17.345574+00:00",
+    "teams": [
+      {
+        "id": 418278010,
+        "name": "Barcelona",
+        "points": 39,
+        "played": 14,
+        "goalsFor": 56,
+        "goalsAgainst": 16,
+        "position": 1,
+        "sourceId": "83"
+      },
+      {
+        "id": 3542330727,
+        "name": "Atlético Madrid",
+        "points": 34,
+        "played": 14,
+        "goalsFor": 29,
+        "goalsAgainst": 12,
+        "position": 2,
+        "sourceId": "1068"
+      },
+      {
+        "id": 2898690600,
+        "name": "Real Madrid",
+        "points": 33,
+        "played": 14,
+        "goalsFor": 34,
+        "goalsAgainst": 13,
+        "position": 3,
+        "sourceId": "86"
+      },
+      {
+        "id": 3843095170,
+        "name": "Real Betis",
+        "points": 27,
+        "played": 14,
+        "goalsFor": 21,
+        "goalsAgainst": 17,
+        "position": 4,
+        "sourceId": "244"
+      },
+      {
+        "id": 3895707530,
+        "name": "Real Sociedad",
+        "points": 22,
+        "played": 13,
+        "goalsFor": 23,
+        "goalsAgainst": 23,
+        "position": 5,
+        "sourceId": "89"
+      },
+      {
+        "id": 2618643479,
+        "name": "Racing Santander",
+        "points": 20,
+        "played": 14,
+        "goalsFor": 23,
+        "goalsAgainst": 33,
+        "position": 6,
+        "sourceId": "87"
+      },
+      {
+        "id": 3327815286,
+        "name": "Athletic Bilbao",
+        "points": 19,
+        "played": 13,
+        "goalsFor": 19,
+        "goalsAgainst": 15,
+        "position": 7,
+        "sourceId": "93"
+      },
+      {
+        "id": 137796659,
+        "name": "Alavés",
+        "points": 19,
+        "played": 14,
+        "goalsFor": 20,
+        "goalsAgainst": 19,
+        "position": 8,
+        "sourceId": "96"
+      },
+      {
+        "id": 1563710680,
+        "name": "Sevilla",
+        "points": 19,
+        "played": 13,
+        "goalsFor": 18,
+        "goalsAgainst": 20,
+        "position": 9,
+        "sourceId": "243"
+      },
+      {
+        "id": 4076848127,
+        "name": "Villarreal",
+        "points": 18,
+        "played": 14,
+        "goalsFor": 21,
+        "goalsAgainst": 19,
+        "position": 10,
+        "sourceId": "102"
+      },
+      {
+        "id": 2721363159,
+        "name": "Osasuna",
+        "points": 16,
+        "played": 14,
+        "goalsFor": 14,
+        "goalsAgainst": 24,
+        "position": 11,
+        "sourceId": "97"
+      },
+      {
+        "id": 3954215064,
+        "name": "Espanyol",
+        "points": 15,
+        "played": 13,
+        "goalsFor": 14,
+        "goalsAgainst": 14,
+        "position": 12,
+        "sourceId": "88"
+      },
+      {
+        "id": 3626330792,
+        "name": "Deportivo A Coruña",
+        "points": 15,
+        "played": 14,
+        "goalsFor": 17,
+        "goalsAgainst": 22,
+        "position": 13,
+        "sourceId": "90"
+      },
+      {
+        "id": 3479518012,
+        "name": "Rayo Vallecano",
+        "points": 15,
+        "played": 13,
+        "goalsFor": 16,
+        "goalsAgainst": 22,
+        "position": 14,
+        "sourceId": "101"
+      },
+      {
+        "id": 416150701,
+        "name": "Celta Vigo",
+        "points": 13,
+        "played": 14,
+        "goalsFor": 12,
+        "goalsAgainst": 14,
+        "position": 15,
+        "sourceId": "85"
+      },
+      {
+        "id": 2259635026,
+        "name": "Valencia",
+        "points": 13,
+        "played": 14,
+        "goalsFor": 10,
+        "goalsAgainst": 21,
+        "position": 16,
+        "sourceId": "94"
+      },
+      {
+        "id": 3587178228,
+        "name": "Levante",
+        "points": 12,
+        "played": 14,
+        "goalsFor": 18,
+        "goalsAgainst": 25,
+        "position": 17,
+        "sourceId": "1538"
+      },
+      {
+        "id": 654305354,
+        "name": "Getafe",
+        "points": 12,
+        "played": 13,
+        "goalsFor": 8,
+        "goalsAgainst": 21,
+        "position": 18,
+        "sourceId": "2922"
+      },
+      {
+        "id": 1083761366,
+        "name": "Elche",
+        "points": 11,
+        "played": 14,
+        "goalsFor": 17,
+        "goalsAgainst": 24,
+        "position": 19,
+        "sourceId": "3751"
+      },
+      {
+        "id": 1801350210,
+        "name": "Málaga",
+        "points": 5,
+        "played": 14,
+        "goalsFor": 12,
+        "goalsAgainst": 28,
+        "position": 20,
+        "sourceId": "99"
+      }
+    ]
+  },
+  "before": {
+    "date": "2026-11-29",
     "fetchedAt": "2026-11-29T11:39:46.430751+00:00",
     "teams": [
       {
@@ -92,212 +298,6 @@
         "goalsAgainst": 20,
         "position": 9,
         "sourceId": "243"
-      },
-      {
-        "id": 4076848127,
-        "name": "Villarreal",
-        "points": 15,
-        "played": 13,
-        "goalsFor": 19,
-        "goalsAgainst": 18,
-        "position": 10,
-        "sourceId": "102"
-      },
-      {
-        "id": 3954215064,
-        "name": "Espanyol",
-        "points": 15,
-        "played": 13,
-        "goalsFor": 14,
-        "goalsAgainst": 14,
-        "position": 11,
-        "sourceId": "88"
-      },
-      {
-        "id": 3626330792,
-        "name": "Deportivo A Coruña",
-        "points": 15,
-        "played": 13,
-        "goalsFor": 16,
-        "goalsAgainst": 17,
-        "position": 12,
-        "sourceId": "90"
-      },
-      {
-        "id": 3479518012,
-        "name": "Rayo Vallecano",
-        "points": 15,
-        "played": 13,
-        "goalsFor": 16,
-        "goalsAgainst": 22,
-        "position": 13,
-        "sourceId": "101"
-      },
-      {
-        "id": 2721363159,
-        "name": "Osasuna",
-        "points": 15,
-        "played": 13,
-        "goalsFor": 13,
-        "goalsAgainst": 23,
-        "position": 14,
-        "sourceId": "97"
-      },
-      {
-        "id": 416150701,
-        "name": "Celta Vigo",
-        "points": 13,
-        "played": 13,
-        "goalsFor": 11,
-        "goalsAgainst": 12,
-        "position": 15,
-        "sourceId": "85"
-      },
-      {
-        "id": 3587178228,
-        "name": "Levante",
-        "points": 12,
-        "played": 14,
-        "goalsFor": 18,
-        "goalsAgainst": 25,
-        "position": 16,
-        "sourceId": "1538"
-      },
-      {
-        "id": 2259635026,
-        "name": "Valencia",
-        "points": 12,
-        "played": 13,
-        "goalsFor": 9,
-        "goalsAgainst": 20,
-        "position": 17,
-        "sourceId": "94"
-      },
-      {
-        "id": 654305354,
-        "name": "Getafe",
-        "points": 12,
-        "played": 13,
-        "goalsFor": 8,
-        "goalsAgainst": 21,
-        "position": 18,
-        "sourceId": "2922"
-      },
-      {
-        "id": 1083761366,
-        "name": "Elche",
-        "points": 11,
-        "played": 14,
-        "goalsFor": 17,
-        "goalsAgainst": 24,
-        "position": 19,
-        "sourceId": "3751"
-      },
-      {
-        "id": 1801350210,
-        "name": "Málaga",
-        "points": 5,
-        "played": 14,
-        "goalsFor": 12,
-        "goalsAgainst": 28,
-        "position": 20,
-        "sourceId": "99"
-      }
-    ]
-  },
-  "before": {
-    "date": "2026-11-28",
-    "fetchedAt": "2026-11-28T21:36:42.008308+00:00",
-    "teams": [
-      {
-        "id": 418278010,
-        "name": "Barcelona",
-        "points": 36,
-        "played": 13,
-        "goalsFor": 51,
-        "goalsAgainst": 15,
-        "position": 1,
-        "sourceId": "83"
-      },
-      {
-        "id": 3542330727,
-        "name": "Atlético Madrid",
-        "points": 34,
-        "played": 14,
-        "goalsFor": 29,
-        "goalsAgainst": 12,
-        "position": 2,
-        "sourceId": "1068"
-      },
-      {
-        "id": 2898690600,
-        "name": "Real Madrid",
-        "points": 33,
-        "played": 13,
-        "goalsFor": 33,
-        "goalsAgainst": 11,
-        "position": 3,
-        "sourceId": "86"
-      },
-      {
-        "id": 3843095170,
-        "name": "Real Betis",
-        "points": 27,
-        "played": 14,
-        "goalsFor": 21,
-        "goalsAgainst": 17,
-        "position": 4,
-        "sourceId": "244"
-      },
-      {
-        "id": 3895707530,
-        "name": "Real Sociedad",
-        "points": 22,
-        "played": 13,
-        "goalsFor": 23,
-        "goalsAgainst": 23,
-        "position": 5,
-        "sourceId": "89"
-      },
-      {
-        "id": 2618643479,
-        "name": "Racing Santander",
-        "points": 20,
-        "played": 14,
-        "goalsFor": 23,
-        "goalsAgainst": 33,
-        "position": 6,
-        "sourceId": "87"
-      },
-      {
-        "id": 3327815286,
-        "name": "Athletic Bilbao",
-        "points": 19,
-        "played": 13,
-        "goalsFor": 19,
-        "goalsAgainst": 15,
-        "position": 7,
-        "sourceId": "93"
-      },
-      {
-        "id": 1563710680,
-        "name": "Sevilla",
-        "points": 19,
-        "played": 13,
-        "goalsFor": 18,
-        "goalsAgainst": 20,
-        "position": 8,
-        "sourceId": "243"
-      },
-      {
-        "id": 137796659,
-        "name": "Alavés",
-        "points": 16,
-        "played": 13,
-        "goalsFor": 18,
-        "goalsAgainst": 18,
-        "position": 9,
-        "sourceId": "96"
       },
       {
         "id": 4076848127,
@@ -5245,6 +5245,212 @@
           "goalsAgainst": 18,
           "position": 9,
           "sourceId": "96"
+        },
+        {
+          "id": 4076848127,
+          "name": "Villarreal",
+          "points": 15,
+          "played": 13,
+          "goalsFor": 19,
+          "goalsAgainst": 18,
+          "position": 10,
+          "sourceId": "102"
+        },
+        {
+          "id": 3954215064,
+          "name": "Espanyol",
+          "points": 15,
+          "played": 13,
+          "goalsFor": 14,
+          "goalsAgainst": 14,
+          "position": 11,
+          "sourceId": "88"
+        },
+        {
+          "id": 3626330792,
+          "name": "Deportivo A Coruña",
+          "points": 15,
+          "played": 13,
+          "goalsFor": 16,
+          "goalsAgainst": 17,
+          "position": 12,
+          "sourceId": "90"
+        },
+        {
+          "id": 3479518012,
+          "name": "Rayo Vallecano",
+          "points": 15,
+          "played": 13,
+          "goalsFor": 16,
+          "goalsAgainst": 22,
+          "position": 13,
+          "sourceId": "101"
+        },
+        {
+          "id": 2721363159,
+          "name": "Osasuna",
+          "points": 15,
+          "played": 13,
+          "goalsFor": 13,
+          "goalsAgainst": 23,
+          "position": 14,
+          "sourceId": "97"
+        },
+        {
+          "id": 416150701,
+          "name": "Celta Vigo",
+          "points": 13,
+          "played": 13,
+          "goalsFor": 11,
+          "goalsAgainst": 12,
+          "position": 15,
+          "sourceId": "85"
+        },
+        {
+          "id": 3587178228,
+          "name": "Levante",
+          "points": 12,
+          "played": 14,
+          "goalsFor": 18,
+          "goalsAgainst": 25,
+          "position": 16,
+          "sourceId": "1538"
+        },
+        {
+          "id": 2259635026,
+          "name": "Valencia",
+          "points": 12,
+          "played": 13,
+          "goalsFor": 9,
+          "goalsAgainst": 20,
+          "position": 17,
+          "sourceId": "94"
+        },
+        {
+          "id": 654305354,
+          "name": "Getafe",
+          "points": 12,
+          "played": 13,
+          "goalsFor": 8,
+          "goalsAgainst": 21,
+          "position": 18,
+          "sourceId": "2922"
+        },
+        {
+          "id": 1083761366,
+          "name": "Elche",
+          "points": 11,
+          "played": 14,
+          "goalsFor": 17,
+          "goalsAgainst": 24,
+          "position": 19,
+          "sourceId": "3751"
+        },
+        {
+          "id": 1801350210,
+          "name": "Málaga",
+          "points": 5,
+          "played": 14,
+          "goalsFor": 12,
+          "goalsAgainst": 28,
+          "position": 20,
+          "sourceId": "99"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-29",
+      "fetchedAt": "2026-11-29T11:39:46.430751+00:00",
+      "teams": [
+        {
+          "id": 418278010,
+          "name": "Barcelona",
+          "points": 36,
+          "played": 13,
+          "goalsFor": 51,
+          "goalsAgainst": 15,
+          "position": 1,
+          "sourceId": "83"
+        },
+        {
+          "id": 3542330727,
+          "name": "Atlético Madrid",
+          "points": 34,
+          "played": 14,
+          "goalsFor": 29,
+          "goalsAgainst": 12,
+          "position": 2,
+          "sourceId": "1068"
+        },
+        {
+          "id": 2898690600,
+          "name": "Real Madrid",
+          "points": 33,
+          "played": 14,
+          "goalsFor": 34,
+          "goalsAgainst": 13,
+          "position": 3,
+          "sourceId": "86"
+        },
+        {
+          "id": 3843095170,
+          "name": "Real Betis",
+          "points": 27,
+          "played": 14,
+          "goalsFor": 21,
+          "goalsAgainst": 17,
+          "position": 4,
+          "sourceId": "244"
+        },
+        {
+          "id": 3895707530,
+          "name": "Real Sociedad",
+          "points": 22,
+          "played": 13,
+          "goalsFor": 23,
+          "goalsAgainst": 23,
+          "position": 5,
+          "sourceId": "89"
+        },
+        {
+          "id": 2618643479,
+          "name": "Racing Santander",
+          "points": 20,
+          "played": 14,
+          "goalsFor": 23,
+          "goalsAgainst": 33,
+          "position": 6,
+          "sourceId": "87"
+        },
+        {
+          "id": 3327815286,
+          "name": "Athletic Bilbao",
+          "points": 19,
+          "played": 13,
+          "goalsFor": 19,
+          "goalsAgainst": 15,
+          "position": 7,
+          "sourceId": "93"
+        },
+        {
+          "id": 137796659,
+          "name": "Alavés",
+          "points": 19,
+          "played": 14,
+          "goalsFor": 20,
+          "goalsAgainst": 19,
+          "position": 8,
+          "sourceId": "96"
+        },
+        {
+          "id": 1563710680,
+          "name": "Sevilla",
+          "points": 19,
+          "played": 13,
+          "goalsFor": 18,
+          "goalsAgainst": 20,
+          "position": 9,
+          "sourceId": "243"
         },
         {
           "id": 4076848127,

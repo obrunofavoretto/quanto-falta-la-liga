@@ -1,7 +1,7 @@
 {
   "league": "esp-la-liga",
   "season": 2026,
-  "fetchedAt": "2026-11-29T11:39:46.430751+00:00",
+  "fetchedAt": "2026-11-29T20:07:17.345574+00:00",
   "sourceUrl": "https://www.espn.com/soccer/league/_/name/esp.1",
   "license": "CC BY-SA 4.0",
   "source": "ESPN + Wikipedia",
@@ -20,7 +20,7 @@
       "id": 418278010,
       "name": "Barcelona",
       "sourceId": "83",
-      "completed": 13
+      "completed": 14
     },
     {
       "id": 3542330727,
@@ -74,7 +74,13 @@
       "id": 4076848127,
       "name": "Villarreal",
       "sourceId": "102",
-      "completed": 13
+      "completed": 14
+    },
+    {
+      "id": 2721363159,
+      "name": "Osasuna",
+      "sourceId": "97",
+      "completed": 14
     },
     {
       "id": 3954215064,
@@ -86,7 +92,7 @@
       "id": 3626330792,
       "name": "Deportivo A Coruña",
       "sourceId": "90",
-      "completed": 13
+      "completed": 14
     },
     {
       "id": 3479518012,
@@ -95,28 +101,22 @@
       "completed": 13
     },
     {
-      "id": 2721363159,
-      "name": "Osasuna",
-      "sourceId": "97",
-      "completed": 13
-    },
-    {
       "id": 416150701,
       "name": "Celta Vigo",
       "sourceId": "85",
-      "completed": 13
-    },
-    {
-      "id": 3587178228,
-      "name": "Levante",
-      "sourceId": "1538",
       "completed": 14
     },
     {
       "id": 2259635026,
       "name": "Valencia",
       "sourceId": "94",
-      "completed": 13
+      "completed": 14
+    },
+    {
+      "id": 3587178228,
+      "name": "Levante",
+      "sourceId": "1538",
+      "completed": 14
     },
     {
       "id": 654305354,
@@ -3688,8 +3688,99 @@
       ],
       "firstScorer": 137796659,
       "firstGoalStatus": "known"
+    },
+    {
+      "id": "401882787",
+      "date": "2026-11-29T13:00Z",
+      "home": 2259635026,
+      "away": 2721363159,
+      "hg": 1,
+      "ag": 1,
+      "goals": [
+        {
+          "team": 2721363159,
+          "minute": "63",
+          "bin": 5
+        },
+        {
+          "team": 2259635026,
+          "minute": "74",
+          "bin": 5
+        }
+      ],
+      "firstScorer": 2721363159,
+      "firstGoalStatus": "known"
+    },
+    {
+      "id": "401882794",
+      "date": "2026-11-29T15:15Z",
+      "home": 3626330792,
+      "away": 418278010,
+      "hg": 1,
+      "ag": 5,
+      "goals": [
+        {
+          "team": 418278010,
+          "minute": "2",
+          "bin": 0
+        },
+        {
+          "team": 3626330792,
+          "minute": "9",
+          "bin": 0
+        },
+        {
+          "team": 418278010,
+          "minute": "20",
+          "bin": 1
+        },
+        {
+          "team": 418278010,
+          "minute": "50",
+          "bin": 4
+        },
+        {
+          "team": 418278010,
+          "minute": "83",
+          "bin": 6
+        },
+        {
+          "team": 418278010,
+          "minute": "90+1",
+          "bin": 7
+        }
+      ],
+      "firstScorer": 418278010,
+      "firstGoalStatus": "known"
+    },
+    {
+      "id": "401882795",
+      "date": "2026-11-29T17:30Z",
+      "home": 416150701,
+      "away": 4076848127,
+      "hg": 1,
+      "ag": 2,
+      "goals": [
+        {
+          "team": 4076848127,
+          "minute": "3",
+          "bin": 0
+        },
+        {
+          "team": 416150701,
+          "minute": "30",
+          "bin": 1
+        },
+        {
+          "team": 4076848127,
+          "minute": "54",
+          "bin": 4
+        }
+      ],
+      "firstScorer": 4076848127,
+      "firstGoalStatus": "known"
     }
   ],
-  "completedMatches": 134,
+  "completedMatches": 137,
   "excluded": []
 }
