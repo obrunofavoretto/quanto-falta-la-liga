@@ -1,7 +1,7 @@
 {
   "league": "esp-la-liga",
   "season": 2026,
-  "fetchedAt": "2026-11-29T20:07:17.345574+00:00",
+  "fetchedAt": "2026-11-30T02:31:48.775121+00:00",
   "sourceUrl": "https://www.espn.com/soccer/league/_/name/esp.1",
   "license": "CC BY-SA 4.0",
   "source": "ESPN + Wikipedia",
@@ -41,10 +41,16 @@
       "completed": 14
     },
     {
+      "id": 1563710680,
+      "name": "Sevilla",
+      "sourceId": "243",
+      "completed": 14
+    },
+    {
       "id": 3895707530,
       "name": "Real Sociedad",
       "sourceId": "89",
-      "completed": 13
+      "completed": 14
     },
     {
       "id": 2618643479,
@@ -63,12 +69,6 @@
       "name": "Alavés",
       "sourceId": "96",
       "completed": 14
-    },
-    {
-      "id": 1563710680,
-      "name": "Sevilla",
-      "sourceId": "243",
-      "completed": 13
     },
     {
       "id": 4076848127,
@@ -3779,8 +3779,50 @@
       ],
       "firstScorer": 4076848127,
       "firstGoalStatus": "known"
+    },
+    {
+      "id": "401882788",
+      "date": "2026-11-29T20:00Z",
+      "home": 3895707530,
+      "away": 1563710680,
+      "hg": 2,
+      "ag": 4,
+      "goals": [
+        {
+          "team": 1563710680,
+          "minute": "2",
+          "bin": 0
+        },
+        {
+          "team": 1563710680,
+          "minute": "37",
+          "bin": 2
+        },
+        {
+          "team": 3895707530,
+          "minute": "49",
+          "bin": 4
+        },
+        {
+          "team": 1563710680,
+          "minute": "84",
+          "bin": 6
+        },
+        {
+          "team": 3895707530,
+          "minute": "90",
+          "bin": 6
+        },
+        {
+          "team": 1563710680,
+          "minute": "90+6",
+          "bin": 7
+        }
+      ],
+      "firstScorer": 1563710680,
+      "firstGoalStatus": "known"
     }
   ],
-  "completedMatches": 137,
+  "completedMatches": 138,
   "excluded": []
 }

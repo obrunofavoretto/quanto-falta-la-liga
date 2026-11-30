@@ -1,7 +1,7 @@
 {
   "league": "esp-la-liga",
   "season": 2026,
-  "fetchedAt": "2026-11-29T20:07:17.345574+00:00",
+  "fetchedAt": "2026-11-30T02:31:48.775121+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_La_Liga",
   "license": "CC BY-SA 4.0",
   "teams": [
@@ -94,16 +94,38 @@
       }
     },
     {
+      "id": 1563710680,
+      "name": "Sevilla",
+      "home": {
+        "played": 7,
+        "points": 11,
+        "wins": 3,
+        "draws": 2,
+        "losses": 2,
+        "goalsFor": 8,
+        "goalsAgainst": 8
+      },
+      "away": {
+        "played": 7,
+        "points": 11,
+        "wins": 3,
+        "draws": 2,
+        "losses": 2,
+        "goalsFor": 14,
+        "goalsAgainst": 14
+      }
+    },
+    {
       "id": 3895707530,
       "name": "Real Sociedad",
       "home": {
-        "played": 6,
+        "played": 7,
         "points": 13,
         "wins": 4,
         "draws": 1,
-        "losses": 1,
-        "goalsFor": 8,
-        "goalsAgainst": 7
+        "losses": 2,
+        "goalsFor": 10,
+        "goalsAgainst": 11
       },
       "away": {
         "played": 7,
@@ -178,28 +200,6 @@
         "draws": 3,
         "losses": 3,
         "goalsFor": 6,
-        "goalsAgainst": 12
-      }
-    },
-    {
-      "id": 1563710680,
-      "name": "Sevilla",
-      "home": {
-        "played": 7,
-        "points": 11,
-        "wins": 3,
-        "draws": 2,
-        "losses": 2,
-        "goalsFor": 8,
-        "goalsAgainst": 8
-      },
-      "away": {
-        "played": 6,
-        "points": 8,
-        "wins": 2,
-        "draws": 2,
-        "losses": 2,
-        "goalsFor": 10,
         "goalsAgainst": 12
       }
     },
