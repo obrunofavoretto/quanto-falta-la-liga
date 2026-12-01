@@ -1,7 +1,7 @@
 {
   "league": "esp-la-liga",
   "season": 2026,
-  "fetchedAt": "2026-11-30T13:08:21.082847+00:00",
+  "fetchedAt": "2026-12-01T04:31:32.050618+00:00",
   "sourceUrl": "https://www.espn.com/soccer/league/_/name/esp.1",
   "license": "CC BY-SA 4.0",
   "source": "ESPN + Wikipedia",
@@ -77,16 +77,16 @@
       "completed": 14
     },
     {
+      "id": 3954215064,
+      "name": "Espanyol",
+      "sourceId": "88",
+      "completed": 14
+    },
+    {
       "id": 2721363159,
       "name": "Osasuna",
       "sourceId": "97",
       "completed": 14
-    },
-    {
-      "id": 3954215064,
-      "name": "Espanyol",
-      "sourceId": "88",
-      "completed": 13
     },
     {
       "id": 3626330792,
@@ -113,16 +113,16 @@
       "completed": 14
     },
     {
+      "id": 654305354,
+      "name": "Getafe",
+      "sourceId": "2922",
+      "completed": 14
+    },
+    {
       "id": 3587178228,
       "name": "Levante",
       "sourceId": "1538",
       "completed": 14
-    },
-    {
-      "id": 654305354,
-      "name": "Getafe",
-      "sourceId": "2922",
-      "completed": 13
     },
     {
       "id": 1083761366,
@@ -3821,8 +3821,19 @@
       ],
       "firstScorer": 1563710680,
       "firstGoalStatus": "known"
+    },
+    {
+      "id": "401882792",
+      "date": "2026-11-30T20:00Z",
+      "home": 3954215064,
+      "away": 654305354,
+      "hg": 0,
+      "ag": 0,
+      "goals": [],
+      "firstScorer": null,
+      "firstGoalStatus": "goalless"
     }
   ],
-  "completedMatches": 138,
+  "completedMatches": 139,
   "excluded": []
 }
