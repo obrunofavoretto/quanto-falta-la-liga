@@ -1,7 +1,7 @@
 {
   "league": "esp-la-liga",
   "season": 2026,
-  "fetchedAt": "2026-12-01T23:34:49.102976+00:00",
+  "fetchedAt": "2026-12-02T20:43:58.094172+00:00",
   "sourceUrl": "https://www.espn.com/soccer/league/_/name/esp.1",
   "license": "CC BY-SA 4.0",
   "source": "ESPN + Wikipedia",
@@ -23,15 +23,15 @@
       "completed": 14
     },
     {
-      "id": 3542330727,
-      "name": "Atlético Madrid",
-      "sourceId": "1068",
-      "completed": 14
-    },
-    {
       "id": 2898690600,
       "name": "Real Madrid",
       "sourceId": "86",
+      "completed": 15
+    },
+    {
+      "id": 3542330727,
+      "name": "Atlético Madrid",
+      "sourceId": "1068",
       "completed": 14
     },
     {
@@ -50,7 +50,7 @@
       "id": 3895707530,
       "name": "Real Sociedad",
       "sourceId": "89",
-      "completed": 14
+      "completed": 15
     },
     {
       "id": 2618643479,
@@ -3832,8 +3832,40 @@
       "goals": [],
       "firstScorer": null,
       "firstGoalStatus": "goalless"
+    },
+    {
+      "id": "401882698",
+      "date": "2026-12-02T18:00Z",
+      "home": 3895707530,
+      "away": 2898690600,
+      "hg": 0,
+      "ag": 4,
+      "goals": [
+        {
+          "team": 2898690600,
+          "minute": "51",
+          "bin": 4
+        },
+        {
+          "team": 2898690600,
+          "minute": "65",
+          "bin": 5
+        },
+        {
+          "team": 2898690600,
+          "minute": "71",
+          "bin": 5
+        },
+        {
+          "team": 2898690600,
+          "minute": "76",
+          "bin": 6
+        }
+      ],
+      "firstScorer": 2898690600,
+      "firstGoalStatus": "known"
     }
   ],
-  "completedMatches": 139,
+  "completedMatches": 140,
   "excluded": []
 }

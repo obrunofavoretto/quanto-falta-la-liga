@@ -1,7 +1,7 @@
 {
   "league": "esp-la-liga",
   "season": 2026,
-  "fetchedAt": "2026-12-01T23:34:49.102976+00:00",
+  "fetchedAt": "2026-12-02T20:43:58.094172+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_La_Liga",
   "license": "CC BY-SA 4.0",
   "source": "Wikipédia — colaboradores do artigo",
@@ -18,24 +18,24 @@
       "sourceId": "83"
     },
     {
+      "id": 2898690600,
+      "name": "Real Madrid",
+      "points": 36,
+      "played": 15,
+      "goalsFor": 38,
+      "goalsAgainst": 13,
+      "position": 2,
+      "sourceId": "86"
+    },
+    {
       "id": 3542330727,
       "name": "Atlético Madrid",
       "points": 34,
       "played": 14,
       "goalsFor": 29,
       "goalsAgainst": 12,
-      "position": 2,
-      "sourceId": "1068"
-    },
-    {
-      "id": 2898690600,
-      "name": "Real Madrid",
-      "points": 33,
-      "played": 14,
-      "goalsFor": 34,
-      "goalsAgainst": 13,
       "position": 3,
-      "sourceId": "86"
+      "sourceId": "1068"
     },
     {
       "id": 3843095170,
@@ -61,9 +61,9 @@
       "id": 3895707530,
       "name": "Real Sociedad",
       "points": 22,
-      "played": 14,
+      "played": 15,
       "goalsFor": 25,
-      "goalsAgainst": 27,
+      "goalsAgainst": 31,
       "position": 6,
       "sourceId": "89"
     },

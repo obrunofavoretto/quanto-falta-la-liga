@@ -1,7 +1,7 @@
 {
   "league": "esp-la-liga",
   "season": 2026,
-  "fetchedAt": "2026-12-01T23:34:49.102976+00:00",
+  "fetchedAt": "2026-12-02T20:43:58.094172+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_La_Liga",
   "license": "CC BY-SA 4.0",
   "teams": [
@@ -28,6 +28,28 @@
       }
     },
     {
+      "id": 2898690600,
+      "name": "Real Madrid",
+      "home": {
+        "played": 7,
+        "points": 18,
+        "wins": 6,
+        "draws": 0,
+        "losses": 1,
+        "goalsFor": 20,
+        "goalsAgainst": 6
+      },
+      "away": {
+        "played": 8,
+        "points": 18,
+        "wins": 6,
+        "draws": 0,
+        "losses": 2,
+        "goalsFor": 18,
+        "goalsAgainst": 7
+      }
+    },
+    {
       "id": 3542330727,
       "name": "Atlético Madrid",
       "home": {
@@ -46,28 +68,6 @@
         "draws": 0,
         "losses": 1,
         "goalsFor": 17,
-        "goalsAgainst": 7
-      }
-    },
-    {
-      "id": 2898690600,
-      "name": "Real Madrid",
-      "home": {
-        "played": 7,
-        "points": 18,
-        "wins": 6,
-        "draws": 0,
-        "losses": 1,
-        "goalsFor": 20,
-        "goalsAgainst": 6
-      },
-      "away": {
-        "played": 7,
-        "points": 15,
-        "wins": 5,
-        "draws": 0,
-        "losses": 2,
-        "goalsFor": 14,
         "goalsAgainst": 7
       }
     },
@@ -119,13 +119,13 @@
       "id": 3895707530,
       "name": "Real Sociedad",
       "home": {
-        "played": 7,
+        "played": 8,
         "points": 13,
         "wins": 4,
         "draws": 1,
-        "losses": 2,
+        "losses": 3,
         "goalsFor": 10,
-        "goalsAgainst": 11
+        "goalsAgainst": 15
       },
       "away": {
         "played": 7,
