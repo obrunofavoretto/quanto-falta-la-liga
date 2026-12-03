@@ -1,7 +1,7 @@
 {
   "league": "esp-la-liga",
   "season": 2026,
-  "fetchedAt": "2026-12-02T20:43:58.094172+00:00",
+  "fetchedAt": "2026-12-03T20:55:17.359629+00:00",
   "sourceUrl": "https://www.espn.com/soccer/league/_/name/esp.1",
   "license": "CC BY-SA 4.0",
   "source": "ESPN + Wikipedia",
@@ -20,7 +20,7 @@
       "id": 418278010,
       "name": "Barcelona",
       "sourceId": "83",
-      "completed": 14
+      "completed": 15
     },
     {
       "id": 2898690600,
@@ -32,7 +32,7 @@
       "id": 3542330727,
       "name": "Atlético Madrid",
       "sourceId": "1068",
-      "completed": 14
+      "completed": 15
     },
     {
       "id": 3843095170,
@@ -3864,8 +3864,35 @@
       ],
       "firstScorer": 2898690600,
       "firstGoalStatus": "known"
+    },
+    {
+      "id": "401882700",
+      "date": "2026-12-02T20:30Z",
+      "home": 418278010,
+      "away": 3542330727,
+      "hg": 2,
+      "ag": 1,
+      "goals": [
+        {
+          "team": 418278010,
+          "minute": "27",
+          "bin": 1
+        },
+        {
+          "team": 418278010,
+          "minute": "50",
+          "bin": 4
+        },
+        {
+          "team": 3542330727,
+          "minute": "88",
+          "bin": 6
+        }
+      ],
+      "firstScorer": 418278010,
+      "firstGoalStatus": "known"
     }
   ],
-  "completedMatches": 140,
+  "completedMatches": 141,
   "excluded": []
 }

@@ -1,7 +1,7 @@
 {
   "league": "esp-la-liga",
   "season": 2026,
-  "fetchedAt": "2026-12-02T20:43:58.094172+00:00",
+  "fetchedAt": "2026-12-03T20:55:17.359629+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_La_Liga",
   "license": "CC BY-SA 4.0",
   "status": "updated",
@@ -9,12 +9,25 @@
     {
       "id": 418278010,
       "name": "Barcelona",
-      "points": 39,
-      "played": 14,
-      "goalsFor": 56,
-      "goalsAgainst": 16,
+      "points": 42,
+      "played": 15,
+      "goalsFor": 58,
+      "goalsAgainst": 17,
       "position": 1,
       "recent": [
+        {
+          "id": "401882700",
+          "date": 1796243400000,
+          "home": "Barcelona",
+          "away": "Atlético Madrid",
+          "hg": 2,
+          "ag": 1,
+          "points": 3,
+          "opponent": "Atlético Madrid",
+          "venue": "Casa",
+          "score": "2–1",
+          "round": "Rodada a confirmar"
+        },
         {
           "id": "401882794",
           "date": 1795965300000,
@@ -131,23 +144,10 @@
           "venue": "Casa",
           "score": "7–2",
           "round": "Rodada a confirmar"
-        },
-        {
-          "id": "401882883",
-          "date": 1789308900000,
-          "home": "Levante",
-          "away": "Barcelona",
-          "hg": 2,
-          "ag": 4,
-          "points": 3,
-          "opponent": "Levante",
-          "venue": "Fora",
-          "score": "4–2",
-          "round": "Rodada a confirmar"
         }
       ],
-      "lastMatchId": "401882794",
-      "lastMatchDate": 1795965300000,
+      "lastMatchId": "401882700",
+      "lastMatchDate": 1796243400000,
       "sourceId": "83"
     },
     {
@@ -298,11 +298,24 @@
       "id": 3542330727,
       "name": "Atlético Madrid",
       "points": 34,
-      "played": 14,
-      "goalsFor": 29,
-      "goalsAgainst": 12,
+      "played": 15,
+      "goalsFor": 30,
+      "goalsAgainst": 14,
       "position": 3,
       "recent": [
+        {
+          "id": "401882700",
+          "date": 1796243400000,
+          "home": "Barcelona",
+          "away": "Atlético Madrid",
+          "hg": 2,
+          "ag": 1,
+          "points": 0,
+          "opponent": "Barcelona",
+          "venue": "Fora",
+          "score": "1–2",
+          "round": "Rodada a confirmar"
+        },
         {
           "id": "401882793",
           "date": 1795887000000,
@@ -419,23 +432,10 @@
           "venue": "Casa",
           "score": "4–0",
           "round": "Rodada a confirmar"
-        },
-        {
-          "id": "401882879",
-          "date": 1789326000000,
-          "home": "Real Sociedad",
-          "away": "Atlético Madrid",
-          "hg": 0,
-          "ag": 3,
-          "points": 3,
-          "opponent": "Real Sociedad",
-          "venue": "Fora",
-          "score": "3–0",
-          "round": "Rodada a confirmar"
         }
       ],
-      "lastMatchId": "401882793",
-      "lastMatchDate": 1795887000000,
+      "lastMatchId": "401882700",
+      "lastMatchDate": 1796243400000,
       "sourceId": "1068"
     },
     {
