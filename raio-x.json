@@ -1,7 +1,7 @@
 {
   "league": "esp-la-liga",
   "season": 2026,
-  "fetchedAt": "2026-12-03T20:55:17.359629+00:00",
+  "fetchedAt": "2026-12-04T10:33:37.117239+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_La_Liga",
   "license": "CC BY-SA 4.0",
   "status": "updated",
@@ -4500,7 +4500,7 @@
       "id": "654305354-3587178228",
       "home": 654305354,
       "away": 3587178228,
-      "date": 1797796800000,
+      "date": 1797787800000,
       "round": "Rodada a confirmar",
       "status": "scheduled"
     },
