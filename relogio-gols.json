@@ -1,7 +1,7 @@
 {
   "league": "esp-la-liga",
   "season": 2026,
-  "fetchedAt": "2026-12-04T19:38:16.747483+00:00",
+  "fetchedAt": "2026-12-05T02:19:37.986898+00:00",
   "sourceUrl": "https://www.espn.com/soccer/league/_/name/esp.1",
   "license": "CC BY-SA 4.0",
   "source": "ESPN + Wikipedia",
@@ -53,6 +53,12 @@
       "completed": 15
     },
     {
+      "id": 137796659,
+      "name": "Alavés",
+      "sourceId": "96",
+      "completed": 15
+    },
+    {
       "id": 2618643479,
       "name": "Racing Santander",
       "sourceId": "87",
@@ -65,12 +71,6 @@
       "completed": 13
     },
     {
-      "id": 137796659,
-      "name": "Alavés",
-      "sourceId": "96",
-      "completed": 14
-    },
-    {
       "id": 4076848127,
       "name": "Villarreal",
       "sourceId": "102",
@@ -80,7 +80,7 @@
       "id": 3954215064,
       "name": "Espanyol",
       "sourceId": "88",
-      "completed": 14
+      "completed": 15
     },
     {
       "id": 2721363159,
@@ -3891,8 +3891,40 @@
       ],
       "firstScorer": 418278010,
       "firstGoalStatus": "known"
+    },
+    {
+      "id": "401882786",
+      "date": "2026-12-04T20:00Z",
+      "home": 137796659,
+      "away": 3954215064,
+      "hg": 2,
+      "ag": 2,
+      "goals": [
+        {
+          "team": 137796659,
+          "minute": "11",
+          "bin": 0
+        },
+        {
+          "team": 3954215064,
+          "minute": "43",
+          "bin": 2
+        },
+        {
+          "team": 3954215064,
+          "minute": "76",
+          "bin": 6
+        },
+        {
+          "team": 137796659,
+          "minute": "90+4",
+          "bin": 7
+        }
+      ],
+      "firstScorer": 137796659,
+      "firstGoalStatus": "known"
     }
   ],
-  "completedMatches": 141,
+  "completedMatches": 142,
   "excluded": []
 }

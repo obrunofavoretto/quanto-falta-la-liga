@@ -1,7 +1,7 @@
 {
   "league": "esp-la-liga",
   "season": 2026,
-  "fetchedAt": "2026-12-04T19:38:16.747483+00:00",
+  "fetchedAt": "2026-12-05T02:19:37.986898+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_La_Liga",
   "license": "CC BY-SA 4.0",
   "source": "Wikipédia — colaboradores do artigo",
@@ -68,13 +68,23 @@
       "sourceId": "89"
     },
     {
+      "id": 137796659,
+      "name": "Alavés",
+      "points": 20,
+      "played": 15,
+      "goalsFor": 22,
+      "goalsAgainst": 21,
+      "position": 7,
+      "sourceId": "96"
+    },
+    {
       "id": 2618643479,
       "name": "Racing Santander",
       "points": 20,
       "played": 14,
       "goalsFor": 23,
       "goalsAgainst": 33,
-      "position": 7,
+      "position": 8,
       "sourceId": "87"
     },
     {
@@ -84,18 +94,8 @@
       "played": 13,
       "goalsFor": 19,
       "goalsAgainst": 15,
-      "position": 8,
-      "sourceId": "93"
-    },
-    {
-      "id": 137796659,
-      "name": "Alavés",
-      "points": 19,
-      "played": 14,
-      "goalsFor": 20,
-      "goalsAgainst": 19,
       "position": 9,
-      "sourceId": "96"
+      "sourceId": "93"
     },
     {
       "id": 4076848127,
@@ -110,10 +110,10 @@
     {
       "id": 3954215064,
       "name": "Espanyol",
-      "points": 16,
-      "played": 14,
-      "goalsFor": 14,
-      "goalsAgainst": 14,
+      "points": 17,
+      "played": 15,
+      "goalsFor": 16,
+      "goalsAgainst": 16,
       "position": 11,
       "sourceId": "88"
     },

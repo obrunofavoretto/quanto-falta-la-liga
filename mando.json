@@ -1,7 +1,7 @@
 {
   "league": "esp-la-liga",
   "season": 2026,
-  "fetchedAt": "2026-12-04T19:38:16.747483+00:00",
+  "fetchedAt": "2026-12-05T02:19:37.986898+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_La_Liga",
   "license": "CC BY-SA 4.0",
   "teams": [
@@ -138,6 +138,28 @@
       }
     },
     {
+      "id": 137796659,
+      "name": "Alavés",
+      "home": {
+        "played": 8,
+        "points": 14,
+        "wins": 4,
+        "draws": 2,
+        "losses": 2,
+        "goalsFor": 16,
+        "goalsAgainst": 9
+      },
+      "away": {
+        "played": 7,
+        "points": 6,
+        "wins": 1,
+        "draws": 3,
+        "losses": 3,
+        "goalsFor": 6,
+        "goalsAgainst": 12
+      }
+    },
+    {
       "id": 2618643479,
       "name": "Racing Santander",
       "home": {
@@ -182,28 +204,6 @@
       }
     },
     {
-      "id": 137796659,
-      "name": "Alavés",
-      "home": {
-        "played": 7,
-        "points": 13,
-        "wins": 4,
-        "draws": 1,
-        "losses": 2,
-        "goalsFor": 14,
-        "goalsAgainst": 7
-      },
-      "away": {
-        "played": 7,
-        "points": 6,
-        "wins": 1,
-        "draws": 3,
-        "losses": 3,
-        "goalsFor": 6,
-        "goalsAgainst": 12
-      }
-    },
-    {
       "id": 4076848127,
       "name": "Villarreal",
       "home": {
@@ -238,13 +238,13 @@
         "goalsAgainst": 7
       },
       "away": {
-        "played": 7,
-        "points": 10,
+        "played": 8,
+        "points": 11,
         "wins": 3,
-        "draws": 1,
+        "draws": 2,
         "losses": 3,
-        "goalsFor": 8,
-        "goalsAgainst": 7
+        "goalsFor": 10,
+        "goalsAgainst": 9
       }
     },
     {
