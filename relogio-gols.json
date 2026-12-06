@@ -1,7 +1,7 @@
 {
   "league": "esp-la-liga",
   "season": 2026,
-  "fetchedAt": "2026-12-05T20:03:32.684835+00:00",
+  "fetchedAt": "2026-12-06T01:36:53.260550+00:00",
   "sourceUrl": "https://www.espn.com/soccer/league/_/name/esp.1",
   "license": "CC BY-SA 4.0",
   "source": "ESPN + Wikipedia",
@@ -20,7 +20,7 @@
       "id": 418278010,
       "name": "Barcelona",
       "sourceId": "83",
-      "completed": 15
+      "completed": 16
     },
     {
       "id": 2898690600,
@@ -104,7 +104,7 @@
       "id": 416150701,
       "name": "Celta Vigo",
       "sourceId": "85",
-      "completed": 14
+      "completed": 15
     },
     {
       "id": 2259635026,
@@ -4009,8 +4009,45 @@
       ],
       "firstScorer": 4076848127,
       "firstGoalStatus": "known"
+    },
+    {
+      "id": "401882783",
+      "date": "2026-12-05T20:00Z",
+      "home": 418278010,
+      "away": 416150701,
+      "hg": 4,
+      "ag": 1,
+      "goals": [
+        {
+          "team": 418278010,
+          "minute": "42",
+          "bin": 2
+        },
+        {
+          "team": 418278010,
+          "minute": "57",
+          "bin": 4
+        },
+        {
+          "team": 418278010,
+          "minute": "68",
+          "bin": 5
+        },
+        {
+          "team": 418278010,
+          "minute": "81",
+          "bin": 6
+        },
+        {
+          "team": 416150701,
+          "minute": "89",
+          "bin": 6
+        }
+      ],
+      "firstScorer": 418278010,
+      "firstGoalStatus": "known"
     }
   ],
-  "completedMatches": 145,
+  "completedMatches": 146,
   "excluded": []
 }

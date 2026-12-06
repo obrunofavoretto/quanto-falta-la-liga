@@ -1,7 +1,7 @@
 {
   "league": "esp-la-liga",
   "season": 2026,
-  "fetchedAt": "2026-12-05T20:03:32.684835+00:00",
+  "fetchedAt": "2026-12-06T01:36:53.260550+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_La_Liga",
   "license": "CC BY-SA 4.0",
   "teams": [
@@ -9,13 +9,13 @@
       "id": 418278010,
       "name": "Barcelona",
       "home": {
-        "played": 8,
-        "points": 21,
-        "wins": 7,
+        "played": 9,
+        "points": 24,
+        "wins": 8,
         "draws": 0,
         "losses": 1,
-        "goalsFor": 29,
-        "goalsAgainst": 10
+        "goalsFor": 33,
+        "goalsAgainst": 11
       },
       "away": {
         "played": 7,
@@ -326,13 +326,13 @@
         "goalsAgainst": 8
       },
       "away": {
-        "played": 6,
+        "played": 7,
         "points": 4,
         "wins": 0,
         "draws": 4,
-        "losses": 2,
-        "goalsFor": 2,
-        "goalsAgainst": 6
+        "losses": 3,
+        "goalsFor": 3,
+        "goalsAgainst": 10
       }
     },
     {

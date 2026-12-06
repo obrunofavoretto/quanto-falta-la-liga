@@ -1,7 +1,7 @@
 {
   "league": "esp-la-liga",
   "season": 2026,
-  "fetchedAt": "2026-12-05T20:03:32.684835+00:00",
+  "fetchedAt": "2026-12-06T01:36:53.260550+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_La_Liga",
   "license": "CC BY-SA 4.0",
   "status": "updated",
@@ -9,12 +9,25 @@
     {
       "id": 418278010,
       "name": "Barcelona",
-      "points": 42,
-      "played": 15,
-      "goalsFor": 58,
-      "goalsAgainst": 17,
+      "points": 45,
+      "played": 16,
+      "goalsFor": 62,
+      "goalsAgainst": 18,
       "position": 1,
       "recent": [
+        {
+          "id": "401882783",
+          "date": 1796500800000,
+          "home": "Barcelona",
+          "away": "Celta Vigo",
+          "hg": 4,
+          "ag": 1,
+          "points": 3,
+          "opponent": "Celta Vigo",
+          "venue": "Casa",
+          "score": "4–1",
+          "round": "Rodada a confirmar"
+        },
         {
           "id": "401882700",
           "date": 1796243400000,
@@ -131,23 +144,10 @@
           "venue": "Fora",
           "score": "3–1",
           "round": "Rodada a confirmar"
-        },
-        {
-          "id": "401882871",
-          "date": 1789587000000,
-          "home": "Barcelona",
-          "away": "Racing Santander",
-          "hg": 7,
-          "ag": 2,
-          "points": 3,
-          "opponent": "Racing Santander",
-          "venue": "Casa",
-          "score": "7–2",
-          "round": "Rodada a confirmar"
         }
       ],
-      "lastMatchId": "401882700",
-      "lastMatchDate": 1796243400000,
+      "lastMatchId": "401882783",
+      "lastMatchDate": 1796500800000,
       "sourceId": "83"
     },
     {
@@ -2026,11 +2026,24 @@
       "id": 416150701,
       "name": "Celta Vigo",
       "points": 13,
-      "played": 14,
-      "goalsFor": 12,
-      "goalsAgainst": 14,
+      "played": 15,
+      "goalsFor": 13,
+      "goalsAgainst": 18,
       "position": 15,
       "recent": [
+        {
+          "id": "401882783",
+          "date": 1796500800000,
+          "home": "Barcelona",
+          "away": "Celta Vigo",
+          "hg": 4,
+          "ag": 1,
+          "points": 0,
+          "opponent": "Barcelona",
+          "venue": "Fora",
+          "score": "1–4",
+          "round": "Rodada a confirmar"
+        },
         {
           "id": "401882795",
           "date": 1795973400000,
@@ -2147,23 +2160,10 @@
           "venue": "Casa",
           "score": "1–1",
           "round": "Rodada a confirmar"
-        },
-        {
-          "id": "401882891",
-          "date": 1788800400000,
-          "home": "Getafe",
-          "away": "Celta Vigo",
-          "hg": 1,
-          "ag": 1,
-          "points": 1,
-          "opponent": "Getafe",
-          "venue": "Fora",
-          "score": "1–1",
-          "round": "Rodada a confirmar"
         }
       ],
-      "lastMatchId": "401882795",
-      "lastMatchDate": 1795973400000,
+      "lastMatchId": "401882783",
+      "lastMatchDate": 1796500800000,
       "sourceId": "85"
     },
     {
