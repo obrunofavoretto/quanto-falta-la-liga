@@ -1,7 +1,7 @@
 {
   "league": "esp-la-liga",
   "season": 2026,
-  "fetchedAt": "2026-12-06T10:02:03.525295+00:00",
+  "fetchedAt": "2026-12-06T18:38:44.502813+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_La_Liga",
   "license": "CC BY-SA 4.0",
   "source": "Wikipédia — colaboradores do artigo",
@@ -20,10 +20,10 @@
     {
       "id": 2898690600,
       "name": "Real Madrid",
-      "points": 36,
-      "played": 15,
-      "goalsFor": 38,
-      "goalsAgainst": 13,
+      "points": 37,
+      "played": 16,
+      "goalsFor": 39,
+      "goalsAgainst": 14,
       "position": 2,
       "sourceId": "86"
     },
@@ -78,13 +78,23 @@
       "sourceId": "102"
     },
     {
+      "id": 3327815286,
+      "name": "Athletic Bilbao",
+      "points": 20,
+      "played": 14,
+      "goalsFor": 20,
+      "goalsAgainst": 16,
+      "position": 8,
+      "sourceId": "93"
+    },
+    {
       "id": 137796659,
       "name": "Alavés",
       "points": 20,
       "played": 15,
       "goalsFor": 22,
       "goalsAgainst": 21,
-      "position": 8,
+      "position": 9,
       "sourceId": "96"
     },
     {
@@ -94,18 +104,18 @@
       "played": 15,
       "goalsFor": 24,
       "goalsAgainst": 35,
-      "position": 9,
+      "position": 10,
       "sourceId": "87"
     },
     {
-      "id": 3327815286,
-      "name": "Athletic Bilbao",
+      "id": 2721363159,
+      "name": "Osasuna",
       "points": 19,
-      "played": 13,
-      "goalsFor": 19,
-      "goalsAgainst": 15,
-      "position": 10,
-      "sourceId": "93"
+      "played": 15,
+      "goalsFor": 16,
+      "goalsAgainst": 24,
+      "position": 11,
+      "sourceId": "97"
     },
     {
       "id": 3626330792,
@@ -114,7 +124,7 @@
       "played": 15,
       "goalsFor": 19,
       "goalsAgainst": 23,
-      "position": 11,
+      "position": 12,
       "sourceId": "90"
     },
     {
@@ -124,7 +134,7 @@
       "played": 14,
       "goalsFor": 18,
       "goalsAgainst": 23,
-      "position": 12,
+      "position": 13,
       "sourceId": "101"
     },
     {
@@ -134,18 +144,8 @@
       "played": 15,
       "goalsFor": 16,
       "goalsAgainst": 16,
-      "position": 13,
-      "sourceId": "88"
-    },
-    {
-      "id": 2721363159,
-      "name": "Osasuna",
-      "points": 16,
-      "played": 14,
-      "goalsFor": 14,
-      "goalsAgainst": 24,
       "position": 14,
-      "sourceId": "97"
+      "sourceId": "88"
     },
     {
       "id": 416150701,
@@ -191,9 +191,9 @@
       "id": 1083761366,
       "name": "Elche",
       "points": 11,
-      "played": 14,
+      "played": 15,
       "goalsFor": 17,
-      "goalsAgainst": 24,
+      "goalsAgainst": 26,
       "position": 19,
       "sourceId": "3751"
     },
