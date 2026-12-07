@@ -1,7 +1,7 @@
 {
   "league": "esp-la-liga",
   "season": 2026,
-  "fetchedAt": "2026-12-07T09:42:43.182951+00:00",
+  "fetchedAt": "2026-12-07T23:39:56.103310+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_La_Liga",
   "license": "CC BY-SA 4.0",
   "teams": [
@@ -97,13 +97,13 @@
       "id": 1563710680,
       "name": "Sevilla",
       "home": {
-        "played": 7,
-        "points": 11,
-        "wins": 3,
+        "played": 8,
+        "points": 14,
+        "wins": 4,
         "draws": 2,
         "losses": 2,
-        "goalsFor": 8,
-        "goalsAgainst": 8
+        "goalsFor": 14,
+        "goalsAgainst": 9
       },
       "away": {
         "played": 7,
@@ -436,13 +436,13 @@
         "goalsAgainst": 16
       },
       "away": {
-        "played": 7,
+        "played": 8,
         "points": 2,
         "wins": 0,
         "draws": 2,
-        "losses": 5,
-        "goalsFor": 3,
-        "goalsAgainst": 12
+        "losses": 6,
+        "goalsFor": 4,
+        "goalsAgainst": 18
       }
     }
   ]

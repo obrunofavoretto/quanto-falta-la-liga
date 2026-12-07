@@ -1,7 +1,7 @@
 {
   "league": "esp-la-liga",
   "season": 2026,
-  "fetchedAt": "2026-12-07T09:42:43.182951+00:00",
+  "fetchedAt": "2026-12-07T23:39:56.103310+00:00",
   "sourceUrl": "https://www.espn.com/soccer/league/_/name/esp.1",
   "license": "CC BY-SA 4.0",
   "source": "ESPN + Wikipedia",
@@ -44,7 +44,7 @@
       "id": 1563710680,
       "name": "Sevilla",
       "sourceId": "243",
-      "completed": 14
+      "completed": 15
     },
     {
       "id": 3895707530,
@@ -134,7 +134,7 @@
       "id": 1801350210,
       "name": "Málaga",
       "sourceId": "99",
-      "completed": 14
+      "completed": 15
     }
   ],
   "matches": [
@@ -4184,8 +4184,55 @@
       ],
       "firstScorer": 3542330727,
       "firstGoalStatus": "known"
+    },
+    {
+      "id": "401882778",
+      "date": "2026-12-07T20:00Z",
+      "home": 1563710680,
+      "away": 1801350210,
+      "hg": 6,
+      "ag": 1,
+      "goals": [
+        {
+          "team": 1563710680,
+          "minute": "8",
+          "bin": 0
+        },
+        {
+          "team": 1801350210,
+          "minute": "13",
+          "bin": 0
+        },
+        {
+          "team": 1563710680,
+          "minute": "30",
+          "bin": 1
+        },
+        {
+          "team": 1563710680,
+          "minute": "50",
+          "bin": 4
+        },
+        {
+          "team": 1563710680,
+          "minute": "68",
+          "bin": 5
+        },
+        {
+          "team": 1563710680,
+          "minute": "81",
+          "bin": 6
+        },
+        {
+          "team": 1563710680,
+          "minute": "85",
+          "bin": 6
+        }
+      ],
+      "firstScorer": 1563710680,
+      "firstGoalStatus": "known"
     }
   ],
-  "completedMatches": 150,
+  "completedMatches": 151,
   "excluded": []
 }

@@ -1,7 +1,7 @@
 {
   "league": "esp-la-liga",
   "season": 2026,
-  "fetchedAt": "2026-12-07T09:42:43.182951+00:00",
+  "fetchedAt": "2026-12-07T23:39:56.103310+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_La_Liga",
   "license": "CC BY-SA 4.0",
   "status": "updated",
@@ -585,12 +585,25 @@
     {
       "id": 1563710680,
       "name": "Sevilla",
-      "points": 22,
-      "played": 14,
-      "goalsFor": 22,
-      "goalsAgainst": 22,
+      "points": 25,
+      "played": 15,
+      "goalsFor": 28,
+      "goalsAgainst": 23,
       "position": 5,
       "recent": [
+        {
+          "id": "401882778",
+          "date": 1796673600000,
+          "home": "Sevilla",
+          "away": "Málaga",
+          "hg": 6,
+          "ag": 1,
+          "points": 3,
+          "opponent": "Málaga",
+          "venue": "Casa",
+          "score": "6–1",
+          "round": "Rodada a confirmar"
+        },
         {
           "id": "401882788",
           "date": 1795982400000,
@@ -707,23 +720,10 @@
           "venue": "Fora",
           "score": "1–0",
           "round": "Rodada a confirmar"
-        },
-        {
-          "id": "401882878",
-          "date": 1789153200000,
-          "home": "Sevilla",
-          "away": "Valencia",
-          "hg": 1,
-          "ag": 0,
-          "points": 3,
-          "opponent": "Valencia",
-          "venue": "Casa",
-          "score": "1–0",
-          "round": "Rodada a confirmar"
         }
       ],
-      "lastMatchId": "401882788",
-      "lastMatchDate": 1795982400000,
+      "lastMatchId": "401882778",
+      "lastMatchDate": 1796673600000,
       "sourceId": "243"
     },
     {
@@ -2746,11 +2746,24 @@
       "id": 1801350210,
       "name": "Málaga",
       "points": 5,
-      "played": 14,
-      "goalsFor": 12,
-      "goalsAgainst": 28,
+      "played": 15,
+      "goalsFor": 13,
+      "goalsAgainst": 34,
       "position": 20,
       "recent": [
+        {
+          "id": "401882778",
+          "date": 1796673600000,
+          "home": "Sevilla",
+          "away": "Málaga",
+          "hg": 6,
+          "ag": 1,
+          "points": 0,
+          "opponent": "Sevilla",
+          "venue": "Fora",
+          "score": "1–6",
+          "round": "Rodada a confirmar"
+        },
         {
           "id": "401882790",
           "date": 1795878900000,
@@ -2867,23 +2880,10 @@
           "venue": "Casa",
           "score": "1–3",
           "round": "Rodada a confirmar"
-        },
-        {
-          "id": "401882885",
-          "date": 1789300800000,
-          "home": "Celta Vigo",
-          "away": "Málaga",
-          "hg": 1,
-          "ag": 1,
-          "points": 1,
-          "opponent": "Celta Vigo",
-          "venue": "Fora",
-          "score": "1–1",
-          "round": "Rodada a confirmar"
         }
       ],
-      "lastMatchId": "401882790",
-      "lastMatchDate": 1795878900000,
+      "lastMatchId": "401882778",
+      "lastMatchDate": 1796673600000,
       "sourceId": "99"
     }
   ],
@@ -3343,14 +3343,6 @@
       "date": null,
       "round": "Rodada a confirmar",
       "status": "pending"
-    },
-    {
-      "id": "1563710680-1801350210",
-      "home": 1563710680,
-      "away": 1801350210,
-      "date": 1796673600000,
-      "round": "Rodada a confirmar",
-      "status": "scheduled"
     },
     {
       "id": "3895707530-418278010",
