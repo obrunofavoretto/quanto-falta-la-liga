@@ -1,7 +1,7 @@
 {
   "league": "esp-la-liga",
   "season": 2026,
-  "fetchedAt": "2026-12-06T18:38:44.502813+00:00",
+  "fetchedAt": "2026-12-07T01:02:47.090406+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_La_Liga",
   "license": "CC BY-SA 4.0",
   "teams": [
@@ -53,13 +53,13 @@
       "id": 3542330727,
       "name": "Atlético Madrid",
       "home": {
-        "played": 6,
+        "played": 7,
         "points": 13,
         "wins": 4,
         "draws": 1,
-        "losses": 1,
-        "goalsFor": 12,
-        "goalsAgainst": 5
+        "losses": 2,
+        "goalsFor": 17,
+        "goalsAgainst": 11
       },
       "away": {
         "played": 9,
@@ -84,13 +84,13 @@
         "goalsAgainst": 9
       },
       "away": {
-        "played": 7,
-        "points": 12,
-        "wins": 3,
+        "played": 8,
+        "points": 15,
+        "wins": 4,
         "draws": 3,
         "losses": 1,
-        "goalsFor": 9,
-        "goalsAgainst": 8
+        "goalsFor": 15,
+        "goalsAgainst": 13
       }
     },
     {
@@ -314,6 +314,28 @@
       }
     },
     {
+      "id": 2259635026,
+      "name": "Valencia",
+      "home": {
+        "played": 8,
+        "points": 3,
+        "wins": 0,
+        "draws": 3,
+        "losses": 5,
+        "goalsFor": 4,
+        "goalsAgainst": 15
+      },
+      "away": {
+        "played": 7,
+        "points": 13,
+        "wins": 4,
+        "draws": 1,
+        "losses": 2,
+        "goalsFor": 9,
+        "goalsAgainst": 6
+      }
+    },
+    {
       "id": 416150701,
       "name": "Celta Vigo",
       "home": {
@@ -336,38 +358,16 @@
       }
     },
     {
-      "id": 2259635026,
-      "name": "Valencia",
-      "home": {
-        "played": 8,
-        "points": 3,
-        "wins": 0,
-        "draws": 3,
-        "losses": 5,
-        "goalsFor": 4,
-        "goalsAgainst": 15
-      },
-      "away": {
-        "played": 6,
-        "points": 10,
-        "wins": 3,
-        "draws": 1,
-        "losses": 2,
-        "goalsFor": 6,
-        "goalsAgainst": 6
-      }
-    },
-    {
       "id": 654305354,
       "name": "Getafe",
       "home": {
-        "played": 7,
+        "played": 8,
         "points": 12,
         "wins": 3,
         "draws": 3,
-        "losses": 1,
+        "losses": 2,
         "goalsFor": 8,
-        "goalsAgainst": 7
+        "goalsAgainst": 10
       },
       "away": {
         "played": 7,

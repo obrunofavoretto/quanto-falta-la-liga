@@ -1,7 +1,7 @@
 {
   "league": "esp-la-liga",
   "season": 2026,
-  "fetchedAt": "2026-12-06T18:38:44.502813+00:00",
+  "fetchedAt": "2026-12-07T01:02:47.090406+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_La_Liga",
   "license": "CC BY-SA 4.0",
   "source": "Wikipédia — colaboradores do artigo",
@@ -31,19 +31,19 @@
       "id": 3542330727,
       "name": "Atlético Madrid",
       "points": 34,
-      "played": 15,
-      "goalsFor": 30,
-      "goalsAgainst": 14,
+      "played": 16,
+      "goalsFor": 35,
+      "goalsAgainst": 20,
       "position": 3,
       "sourceId": "1068"
     },
     {
       "id": 3843095170,
       "name": "Real Betis",
-      "points": 27,
-      "played": 14,
-      "goalsFor": 21,
-      "goalsAgainst": 17,
+      "points": 30,
+      "played": 15,
+      "goalsFor": 27,
+      "goalsAgainst": 22,
       "position": 4,
       "sourceId": "244"
     },
@@ -148,32 +148,32 @@
       "sourceId": "88"
     },
     {
+      "id": 2259635026,
+      "name": "Valencia",
+      "points": 16,
+      "played": 15,
+      "goalsFor": 13,
+      "goalsAgainst": 21,
+      "position": 15,
+      "sourceId": "94"
+    },
+    {
       "id": 416150701,
       "name": "Celta Vigo",
       "points": 13,
       "played": 15,
       "goalsFor": 13,
       "goalsAgainst": 18,
-      "position": 15,
-      "sourceId": "85"
-    },
-    {
-      "id": 2259635026,
-      "name": "Valencia",
-      "points": 13,
-      "played": 14,
-      "goalsFor": 10,
-      "goalsAgainst": 21,
       "position": 16,
-      "sourceId": "94"
+      "sourceId": "85"
     },
     {
       "id": 654305354,
       "name": "Getafe",
       "points": 13,
-      "played": 14,
+      "played": 15,
       "goalsFor": 8,
-      "goalsAgainst": 21,
+      "goalsAgainst": 24,
       "position": 17,
       "sourceId": "2922"
     },

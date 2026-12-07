@@ -1,7 +1,7 @@
 {
   "league": "esp-la-liga",
   "season": 2026,
-  "fetchedAt": "2026-12-06T18:38:44.502813+00:00",
+  "fetchedAt": "2026-12-07T01:02:47.090406+00:00",
   "sourceUrl": "https://www.espn.com/soccer/league/_/name/esp.1",
   "license": "CC BY-SA 4.0",
   "source": "ESPN + Wikipedia",
@@ -32,13 +32,13 @@
       "id": 3542330727,
       "name": "Atlético Madrid",
       "sourceId": "1068",
-      "completed": 15
+      "completed": 16
     },
     {
       "id": 3843095170,
       "name": "Real Betis",
       "sourceId": "244",
-      "completed": 14
+      "completed": 15
     },
     {
       "id": 1563710680,
@@ -101,22 +101,22 @@
       "completed": 15
     },
     {
+      "id": 2259635026,
+      "name": "Valencia",
+      "sourceId": "94",
+      "completed": 15
+    },
+    {
       "id": 416150701,
       "name": "Celta Vigo",
       "sourceId": "85",
       "completed": 15
     },
     {
-      "id": 2259635026,
-      "name": "Valencia",
-      "sourceId": "94",
-      "completed": 14
-    },
-    {
       "id": 654305354,
       "name": "Getafe",
       "sourceId": "2922",
-      "completed": 14
+      "completed": 15
     },
     {
       "id": 3587178228,
@@ -4090,8 +4090,102 @@
       ],
       "firstScorer": 3327815286,
       "firstGoalStatus": "known"
+    },
+    {
+      "id": "401882782",
+      "date": "2026-12-06T17:30Z",
+      "home": 654305354,
+      "away": 2259635026,
+      "hg": 0,
+      "ag": 3,
+      "goals": [
+        {
+          "team": 2259635026,
+          "minute": "65",
+          "bin": 5
+        },
+        {
+          "team": 2259635026,
+          "minute": "68",
+          "bin": 5
+        },
+        {
+          "team": 2259635026,
+          "minute": "78",
+          "bin": 6
+        }
+      ],
+      "firstScorer": 2259635026,
+      "firstGoalStatus": "known"
+    },
+    {
+      "id": "401882784",
+      "date": "2026-12-06T20:00Z",
+      "home": 3542330727,
+      "away": 3843095170,
+      "hg": 5,
+      "ag": 6,
+      "goals": [
+        {
+          "team": 3542330727,
+          "minute": "6",
+          "bin": 0
+        },
+        {
+          "team": 3542330727,
+          "minute": "31",
+          "bin": 2
+        },
+        {
+          "team": 3843095170,
+          "minute": "39",
+          "bin": 2
+        },
+        {
+          "team": 3843095170,
+          "minute": "46",
+          "bin": 4
+        },
+        {
+          "team": 3843095170,
+          "minute": "51",
+          "bin": 4
+        },
+        {
+          "team": 3843095170,
+          "minute": "55",
+          "bin": 4
+        },
+        {
+          "team": 3542330727,
+          "minute": "64",
+          "bin": 5
+        },
+        {
+          "team": 3542330727,
+          "minute": "67",
+          "bin": 5
+        },
+        {
+          "team": 3542330727,
+          "minute": "81",
+          "bin": 6
+        },
+        {
+          "team": 3843095170,
+          "minute": "86",
+          "bin": 6
+        },
+        {
+          "team": 3843095170,
+          "minute": "90+9",
+          "bin": 7
+        }
+      ],
+      "firstScorer": 3542330727,
+      "firstGoalStatus": "known"
     }
   ],
-  "completedMatches": 148,
+  "completedMatches": 150,
   "excluded": []
 }
