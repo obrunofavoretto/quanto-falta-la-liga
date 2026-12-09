@@ -1,7 +1,7 @@
 {
   "league": "esp-la-liga",
   "season": 2026,
-  "fetchedAt": "2026-12-09T07:32:19.999621+00:00",
+  "fetchedAt": "2026-12-09T23:12:23.590030+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_La_Liga",
   "license": "CC BY-SA 4.0",
   "source": "Wikipédia — colaboradores do artigo",
@@ -58,13 +58,23 @@
       "sourceId": "243"
     },
     {
+      "id": 3327815286,
+      "name": "Athletic Bilbao",
+      "points": 23,
+      "played": 15,
+      "goalsFor": 25,
+      "goalsAgainst": 16,
+      "position": 6,
+      "sourceId": "93"
+    },
+    {
       "id": 3895707530,
       "name": "Real Sociedad",
       "points": 22,
       "played": 16,
       "goalsFor": 26,
       "goalsAgainst": 34,
-      "position": 6,
+      "position": 7,
       "sourceId": "89"
     },
     {
@@ -74,18 +84,8 @@
       "played": 15,
       "goalsFor": 24,
       "goalsAgainst": 20,
-      "position": 7,
-      "sourceId": "102"
-    },
-    {
-      "id": 3327815286,
-      "name": "Athletic Bilbao",
-      "points": 20,
-      "played": 14,
-      "goalsFor": 20,
-      "goalsAgainst": 16,
       "position": 8,
-      "sourceId": "93"
+      "sourceId": "102"
     },
     {
       "id": 137796659,
@@ -131,9 +131,9 @@
       "id": 3479518012,
       "name": "Rayo Vallecano",
       "points": 18,
-      "played": 14,
+      "played": 15,
       "goalsFor": 18,
-      "goalsAgainst": 23,
+      "goalsAgainst": 28,
       "position": 13,
       "sourceId": "101"
     },

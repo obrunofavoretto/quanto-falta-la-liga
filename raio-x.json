@@ -1,7 +1,7 @@
 {
   "league": "esp-la-liga",
   "season": 2026,
-  "fetchedAt": "2026-12-09T07:32:19.999621+00:00",
+  "fetchedAt": "2026-12-09T23:12:23.590030+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_La_Liga",
   "license": "CC BY-SA 4.0",
   "status": "updated",
@@ -727,13 +727,157 @@
       "sourceId": "243"
     },
     {
+      "id": 3327815286,
+      "name": "Athletic Bilbao",
+      "points": 23,
+      "played": 15,
+      "goalsFor": 25,
+      "goalsAgainst": 16,
+      "position": 6,
+      "recent": [
+        {
+          "id": "401882849",
+          "date": 1796842800000,
+          "home": "Rayo Vallecano",
+          "away": "Athletic Bilbao",
+          "hg": 0,
+          "ag": 5,
+          "points": 3,
+          "opponent": "Rayo Vallecano",
+          "venue": "Fora",
+          "score": "5–0",
+          "round": "Rodada a confirmar"
+        },
+        {
+          "id": "401882785",
+          "date": 1796570100000,
+          "home": "Athletic Bilbao",
+          "away": "Real Madrid",
+          "hg": 1,
+          "ag": 1,
+          "points": 1,
+          "opponent": "Real Madrid",
+          "venue": "Casa",
+          "score": "1–1",
+          "round": "Rodada a confirmar"
+        },
+        {
+          "id": "401882790",
+          "date": 1795878900000,
+          "home": "Málaga",
+          "away": "Athletic Bilbao",
+          "hg": 3,
+          "ag": 4,
+          "points": 3,
+          "opponent": "Málaga",
+          "venue": "Fora",
+          "score": "4–3",
+          "round": "Rodada a confirmar"
+        },
+        {
+          "id": "401882805",
+          "date": 1795204800000,
+          "home": "Athletic Bilbao",
+          "away": "Espanyol",
+          "hg": 0,
+          "ag": 1,
+          "points": 0,
+          "opponent": "Espanyol",
+          "venue": "Casa",
+          "score": "0–1",
+          "round": "Rodada a confirmar"
+        },
+        {
+          "id": "401882811",
+          "date": 1794072600000,
+          "home": "Osasuna",
+          "away": "Athletic Bilbao",
+          "hg": 1,
+          "ag": 1,
+          "points": 1,
+          "opponent": "Osasuna",
+          "venue": "Fora",
+          "score": "1–1",
+          "round": "Rodada a confirmar"
+        },
+        {
+          "id": "401882826",
+          "date": 1793563200000,
+          "home": "Athletic Bilbao",
+          "away": "Real Sociedad",
+          "hg": 2,
+          "ag": 1,
+          "points": 3,
+          "opponent": "Real Sociedad",
+          "venue": "Casa",
+          "score": "2–1",
+          "round": "Rodada a confirmar"
+        },
+        {
+          "id": "401882835",
+          "date": 1792933200000,
+          "home": "Athletic Bilbao",
+          "away": "Getafe",
+          "hg": 4,
+          "ag": 0,
+          "points": 3,
+          "opponent": "Getafe",
+          "venue": "Casa",
+          "score": "4–0",
+          "round": "Rodada a confirmar"
+        },
+        {
+          "id": "401882870",
+          "date": 1792605600000,
+          "home": "Levante",
+          "away": "Athletic Bilbao",
+          "hg": 3,
+          "ag": 1,
+          "points": 0,
+          "opponent": "Levante",
+          "venue": "Fora",
+          "score": "1–3",
+          "round": "Rodada a confirmar"
+        },
+        {
+          "id": "401882838",
+          "date": 1792263600000,
+          "home": "Valencia",
+          "away": "Athletic Bilbao",
+          "hg": 0,
+          "ag": 0,
+          "points": 1,
+          "opponent": "Valencia",
+          "venue": "Fora",
+          "score": "0–0",
+          "round": "Rodada a confirmar"
+        },
+        {
+          "id": "401882866",
+          "date": 1789827300000,
+          "home": "Athletic Bilbao",
+          "away": "Alavés",
+          "hg": 0,
+          "ag": 0,
+          "points": 1,
+          "opponent": "Alavés",
+          "venue": "Casa",
+          "score": "0–0",
+          "round": "Rodada a confirmar"
+        }
+      ],
+      "lastMatchId": "401882849",
+      "lastMatchDate": 1796842800000,
+      "sourceId": "93"
+    },
+    {
       "id": 3895707530,
       "name": "Real Sociedad",
       "points": 22,
       "played": 16,
       "goalsFor": 26,
       "goalsAgainst": 34,
-      "position": 6,
+      "position": 7,
       "recent": [
         {
           "id": "401882777",
@@ -877,7 +1021,7 @@
       "played": 15,
       "goalsFor": 24,
       "goalsAgainst": 20,
-      "position": 7,
+      "position": 8,
       "recent": [
         {
           "id": "401882777",
@@ -1013,150 +1157,6 @@
       "lastMatchId": "401882777",
       "lastMatchDate": 1796491800000,
       "sourceId": "102"
-    },
-    {
-      "id": 3327815286,
-      "name": "Athletic Bilbao",
-      "points": 20,
-      "played": 14,
-      "goalsFor": 20,
-      "goalsAgainst": 16,
-      "position": 8,
-      "recent": [
-        {
-          "id": "401882785",
-          "date": 1796570100000,
-          "home": "Athletic Bilbao",
-          "away": "Real Madrid",
-          "hg": 1,
-          "ag": 1,
-          "points": 1,
-          "opponent": "Real Madrid",
-          "venue": "Casa",
-          "score": "1–1",
-          "round": "Rodada a confirmar"
-        },
-        {
-          "id": "401882790",
-          "date": 1795878900000,
-          "home": "Málaga",
-          "away": "Athletic Bilbao",
-          "hg": 3,
-          "ag": 4,
-          "points": 3,
-          "opponent": "Málaga",
-          "venue": "Fora",
-          "score": "4–3",
-          "round": "Rodada a confirmar"
-        },
-        {
-          "id": "401882805",
-          "date": 1795204800000,
-          "home": "Athletic Bilbao",
-          "away": "Espanyol",
-          "hg": 0,
-          "ag": 1,
-          "points": 0,
-          "opponent": "Espanyol",
-          "venue": "Casa",
-          "score": "0–1",
-          "round": "Rodada a confirmar"
-        },
-        {
-          "id": "401882811",
-          "date": 1794072600000,
-          "home": "Osasuna",
-          "away": "Athletic Bilbao",
-          "hg": 1,
-          "ag": 1,
-          "points": 1,
-          "opponent": "Osasuna",
-          "venue": "Fora",
-          "score": "1–1",
-          "round": "Rodada a confirmar"
-        },
-        {
-          "id": "401882826",
-          "date": 1793563200000,
-          "home": "Athletic Bilbao",
-          "away": "Real Sociedad",
-          "hg": 2,
-          "ag": 1,
-          "points": 3,
-          "opponent": "Real Sociedad",
-          "venue": "Casa",
-          "score": "2–1",
-          "round": "Rodada a confirmar"
-        },
-        {
-          "id": "401882835",
-          "date": 1792933200000,
-          "home": "Athletic Bilbao",
-          "away": "Getafe",
-          "hg": 4,
-          "ag": 0,
-          "points": 3,
-          "opponent": "Getafe",
-          "venue": "Casa",
-          "score": "4–0",
-          "round": "Rodada a confirmar"
-        },
-        {
-          "id": "401882870",
-          "date": 1792605600000,
-          "home": "Levante",
-          "away": "Athletic Bilbao",
-          "hg": 3,
-          "ag": 1,
-          "points": 0,
-          "opponent": "Levante",
-          "venue": "Fora",
-          "score": "1–3",
-          "round": "Rodada a confirmar"
-        },
-        {
-          "id": "401882838",
-          "date": 1792263600000,
-          "home": "Valencia",
-          "away": "Athletic Bilbao",
-          "hg": 0,
-          "ag": 0,
-          "points": 1,
-          "opponent": "Valencia",
-          "venue": "Fora",
-          "score": "0–0",
-          "round": "Rodada a confirmar"
-        },
-        {
-          "id": "401882866",
-          "date": 1789827300000,
-          "home": "Athletic Bilbao",
-          "away": "Alavés",
-          "hg": 0,
-          "ag": 0,
-          "points": 1,
-          "opponent": "Alavés",
-          "venue": "Casa",
-          "score": "0–0",
-          "round": "Rodada a confirmar"
-        },
-        {
-          "id": "401882886",
-          "date": 1789230600000,
-          "home": "Athletic Bilbao",
-          "away": "Elche",
-          "hg": 1,
-          "ag": 1,
-          "points": 1,
-          "opponent": "Elche",
-          "venue": "Casa",
-          "score": "1–1",
-          "round": "Rodada a confirmar"
-        }
-      ],
-      "lastMatchId": "401882785",
-      "lastMatchDate": 1796570100000,
-      "sourceId": "93"
     },
     {
       "id": 137796659,
@@ -1738,11 +1738,24 @@
       "id": 3479518012,
       "name": "Rayo Vallecano",
       "points": 18,
-      "played": 14,
+      "played": 15,
       "goalsFor": 18,
-      "goalsAgainst": 23,
+      "goalsAgainst": 28,
       "position": 13,
       "recent": [
+        {
+          "id": "401882849",
+          "date": 1796842800000,
+          "home": "Rayo Vallecano",
+          "away": "Athletic Bilbao",
+          "hg": 0,
+          "ag": 5,
+          "points": 0,
+          "opponent": "Athletic Bilbao",
+          "venue": "Casa",
+          "score": "0–5",
+          "round": "Rodada a confirmar"
+        },
         {
           "id": "401882779",
           "date": 1796483700000,
@@ -1859,23 +1872,10 @@
           "venue": "Casa",
           "score": "2–1",
           "round": "Rodada a confirmar"
-        },
-        {
-          "id": "401882880",
-          "date": 1789239600000,
-          "home": "Real Madrid",
-          "away": "Rayo Vallecano",
-          "hg": 4,
-          "ag": 1,
-          "points": 0,
-          "opponent": "Real Madrid",
-          "venue": "Fora",
-          "score": "1–4",
-          "round": "Rodada a confirmar"
         }
       ],
-      "lastMatchId": "401882779",
-      "lastMatchDate": 1796483700000,
+      "lastMatchId": "401882849",
+      "lastMatchDate": 1796842800000,
       "sourceId": "101"
     },
     {
@@ -3073,17 +3073,17 @@
       "status": "pending"
     },
     {
-      "id": "3542330727-3895707530",
+      "id": "3542330727-3327815286",
       "home": 3542330727,
-      "away": 3895707530,
+      "away": 3327815286,
       "date": null,
       "round": "Rodada a confirmar",
       "status": "pending"
     },
     {
-      "id": "3542330727-3327815286",
+      "id": "3542330727-3895707530",
       "home": 3542330727,
-      "away": 3327815286,
+      "away": 3895707530,
       "date": null,
       "round": "Rodada a confirmar",
       "status": "pending"
@@ -3177,17 +3177,17 @@
       "status": "pending"
     },
     {
-      "id": "3843095170-4076848127",
+      "id": "3843095170-3327815286",
       "home": 3843095170,
-      "away": 4076848127,
+      "away": 3327815286,
       "date": null,
       "round": "Rodada a confirmar",
       "status": "pending"
     },
     {
-      "id": "3843095170-3327815286",
+      "id": "3843095170-4076848127",
       "home": 3843095170,
-      "away": 3327815286,
+      "away": 4076848127,
       "date": null,
       "round": "Rodada a confirmar",
       "status": "pending"
@@ -3265,6 +3265,14 @@
       "status": "pending"
     },
     {
+      "id": "1563710680-3327815286",
+      "home": 1563710680,
+      "away": 3327815286,
+      "date": null,
+      "round": "Rodada a confirmar",
+      "status": "pending"
+    },
+    {
       "id": "1563710680-3895707530",
       "home": 1563710680,
       "away": 3895707530,
@@ -3276,14 +3284,6 @@
       "id": "1563710680-4076848127",
       "home": 1563710680,
       "away": 4076848127,
-      "date": null,
-      "round": "Rodada a confirmar",
-      "status": "pending"
-    },
-    {
-      "id": "1563710680-3327815286",
-      "home": 1563710680,
-      "away": 3327815286,
       "date": null,
       "round": "Rodada a confirmar",
       "status": "pending"
@@ -3345,6 +3345,94 @@
       "status": "pending"
     },
     {
+      "id": "3327815286-418278010",
+      "home": 3327815286,
+      "away": 418278010,
+      "date": null,
+      "round": "Rodada a confirmar",
+      "status": "pending"
+    },
+    {
+      "id": "3327815286-3843095170",
+      "home": 3327815286,
+      "away": 3843095170,
+      "date": 1797883200000,
+      "round": "Rodada a confirmar",
+      "status": "scheduled"
+    },
+    {
+      "id": "3327815286-4076848127",
+      "home": 3327815286,
+      "away": 4076848127,
+      "date": null,
+      "round": "Rodada a confirmar",
+      "status": "pending"
+    },
+    {
+      "id": "3327815286-2618643479",
+      "home": 3327815286,
+      "away": 2618643479,
+      "date": null,
+      "round": "Rodada a confirmar",
+      "status": "pending"
+    },
+    {
+      "id": "3327815286-2721363159",
+      "home": 3327815286,
+      "away": 2721363159,
+      "date": null,
+      "round": "Rodada a confirmar",
+      "status": "pending"
+    },
+    {
+      "id": "3327815286-3626330792",
+      "home": 3327815286,
+      "away": 3626330792,
+      "date": null,
+      "round": "Rodada a confirmar",
+      "status": "pending"
+    },
+    {
+      "id": "3327815286-3479518012",
+      "home": 3327815286,
+      "away": 3479518012,
+      "date": null,
+      "round": "Rodada a confirmar",
+      "status": "pending"
+    },
+    {
+      "id": "3327815286-2259635026",
+      "home": 3327815286,
+      "away": 2259635026,
+      "date": null,
+      "round": "Rodada a confirmar",
+      "status": "pending"
+    },
+    {
+      "id": "3327815286-416150701",
+      "home": 3327815286,
+      "away": 416150701,
+      "date": null,
+      "round": "Rodada a confirmar",
+      "status": "pending"
+    },
+    {
+      "id": "3327815286-3587178228",
+      "home": 3327815286,
+      "away": 3587178228,
+      "date": null,
+      "round": "Rodada a confirmar",
+      "status": "pending"
+    },
+    {
+      "id": "3327815286-1801350210",
+      "home": 3327815286,
+      "away": 1801350210,
+      "date": null,
+      "round": "Rodada a confirmar",
+      "status": "pending"
+    },
+    {
       "id": "3895707530-418278010",
       "home": 3895707530,
       "away": 418278010,
@@ -3361,17 +3449,17 @@
       "status": "pending"
     },
     {
-      "id": "3895707530-4076848127",
+      "id": "3895707530-3327815286",
       "home": 3895707530,
-      "away": 4076848127,
+      "away": 3327815286,
       "date": null,
       "round": "Rodada a confirmar",
       "status": "pending"
     },
     {
-      "id": "3895707530-3327815286",
+      "id": "3895707530-4076848127",
       "home": 3895707530,
-      "away": 3327815286,
+      "away": 4076848127,
       "date": null,
       "round": "Rodada a confirmar",
       "status": "pending"
@@ -3529,94 +3617,6 @@
       "status": "pending"
     },
     {
-      "id": "3327815286-418278010",
-      "home": 3327815286,
-      "away": 418278010,
-      "date": null,
-      "round": "Rodada a confirmar",
-      "status": "pending"
-    },
-    {
-      "id": "3327815286-3843095170",
-      "home": 3327815286,
-      "away": 3843095170,
-      "date": 1797883200000,
-      "round": "Rodada a confirmar",
-      "status": "scheduled"
-    },
-    {
-      "id": "3327815286-4076848127",
-      "home": 3327815286,
-      "away": 4076848127,
-      "date": null,
-      "round": "Rodada a confirmar",
-      "status": "pending"
-    },
-    {
-      "id": "3327815286-2618643479",
-      "home": 3327815286,
-      "away": 2618643479,
-      "date": null,
-      "round": "Rodada a confirmar",
-      "status": "pending"
-    },
-    {
-      "id": "3327815286-2721363159",
-      "home": 3327815286,
-      "away": 2721363159,
-      "date": null,
-      "round": "Rodada a confirmar",
-      "status": "pending"
-    },
-    {
-      "id": "3327815286-3626330792",
-      "home": 3327815286,
-      "away": 3626330792,
-      "date": null,
-      "round": "Rodada a confirmar",
-      "status": "pending"
-    },
-    {
-      "id": "3327815286-3479518012",
-      "home": 3327815286,
-      "away": 3479518012,
-      "date": null,
-      "round": "Rodada a confirmar",
-      "status": "pending"
-    },
-    {
-      "id": "3327815286-2259635026",
-      "home": 3327815286,
-      "away": 2259635026,
-      "date": null,
-      "round": "Rodada a confirmar",
-      "status": "pending"
-    },
-    {
-      "id": "3327815286-416150701",
-      "home": 3327815286,
-      "away": 416150701,
-      "date": null,
-      "round": "Rodada a confirmar",
-      "status": "pending"
-    },
-    {
-      "id": "3327815286-3587178228",
-      "home": 3327815286,
-      "away": 3587178228,
-      "date": null,
-      "round": "Rodada a confirmar",
-      "status": "pending"
-    },
-    {
-      "id": "3327815286-1801350210",
-      "home": 3327815286,
-      "away": 1801350210,
-      "date": null,
-      "round": "Rodada a confirmar",
-      "status": "pending"
-    },
-    {
       "id": "137796659-418278010",
       "home": 137796659,
       "away": 418278010,
@@ -3649,17 +3649,17 @@
       "status": "pending"
     },
     {
-      "id": "137796659-3895707530",
+      "id": "137796659-3327815286",
       "home": 137796659,
-      "away": 3895707530,
+      "away": 3327815286,
       "date": null,
       "round": "Rodada a confirmar",
       "status": "pending"
     },
     {
-      "id": "137796659-3327815286",
+      "id": "137796659-3895707530",
       "home": 137796659,
-      "away": 3327815286,
+      "away": 3895707530,
       "date": null,
       "round": "Rodada a confirmar",
       "status": "pending"
@@ -3897,6 +3897,14 @@
       "status": "pending"
     },
     {
+      "id": "3626330792-3327815286",
+      "home": 3626330792,
+      "away": 3327815286,
+      "date": 1797174900000,
+      "round": "Rodada a confirmar",
+      "status": "scheduled"
+    },
+    {
       "id": "3626330792-3895707530",
       "home": 3626330792,
       "away": 3895707530,
@@ -3911,14 +3919,6 @@
       "date": null,
       "round": "Rodada a confirmar",
       "status": "pending"
-    },
-    {
-      "id": "3626330792-3327815286",
-      "home": 3626330792,
-      "away": 3327815286,
-      "date": 1797174900000,
-      "round": "Rodada a confirmar",
-      "status": "scheduled"
     },
     {
       "id": "3626330792-137796659",
@@ -4033,14 +4033,6 @@
       "status": "pending"
     },
     {
-      "id": "3479518012-3327815286",
-      "home": 3479518012,
-      "away": 3327815286,
-      "date": 1796842800000,
-      "round": "Rodada a confirmar",
-      "status": "scheduled"
-    },
-    {
       "id": "3479518012-2721363159",
       "home": 3479518012,
       "away": 2721363159,
@@ -4089,6 +4081,14 @@
       "status": "pending"
     },
     {
+      "id": "3954215064-3327815286",
+      "home": 3954215064,
+      "away": 3327815286,
+      "date": null,
+      "round": "Rodada a confirmar",
+      "status": "pending"
+    },
+    {
       "id": "3954215064-3895707530",
       "home": 3954215064,
       "away": 3895707530,
@@ -4100,14 +4100,6 @@
       "id": "3954215064-4076848127",
       "home": 3954215064,
       "away": 4076848127,
-      "date": null,
-      "round": "Rodada a confirmar",
-      "status": "pending"
-    },
-    {
-      "id": "3954215064-3327815286",
-      "home": 3954215064,
-      "away": 3327815286,
       "date": null,
       "round": "Rodada a confirmar",
       "status": "pending"
@@ -4369,6 +4361,14 @@
       "status": "pending"
     },
     {
+      "id": "654305354-3327815286",
+      "home": 654305354,
+      "away": 3327815286,
+      "date": null,
+      "round": "Rodada a confirmar",
+      "status": "pending"
+    },
+    {
       "id": "654305354-3895707530",
       "home": 654305354,
       "away": 3895707530,
@@ -4380,14 +4380,6 @@
       "id": "654305354-4076848127",
       "home": 654305354,
       "away": 4076848127,
-      "date": null,
-      "round": "Rodada a confirmar",
-      "status": "pending"
-    },
-    {
-      "id": "654305354-3327815286",
-      "home": 654305354,
-      "away": 3327815286,
       "date": null,
       "round": "Rodada a confirmar",
       "status": "pending"
@@ -4537,17 +4529,17 @@
       "status": "scheduled"
     },
     {
-      "id": "1083761366-4076848127",
+      "id": "1083761366-3327815286",
       "home": 1083761366,
-      "away": 4076848127,
+      "away": 3327815286,
       "date": null,
       "round": "Rodada a confirmar",
       "status": "pending"
     },
     {
-      "id": "1083761366-3327815286",
+      "id": "1083761366-4076848127",
       "home": 1083761366,
-      "away": 3327815286,
+      "away": 4076848127,
       "date": null,
       "round": "Rodada a confirmar",
       "status": "pending"

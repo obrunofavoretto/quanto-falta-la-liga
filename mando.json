@@ -1,7 +1,7 @@
 {
   "league": "esp-la-liga",
   "season": 2026,
-  "fetchedAt": "2026-12-09T07:32:19.999621+00:00",
+  "fetchedAt": "2026-12-09T23:12:23.590030+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_La_Liga",
   "license": "CC BY-SA 4.0",
   "teams": [
@@ -116,6 +116,28 @@
       }
     },
     {
+      "id": 3327815286,
+      "name": "Athletic Bilbao",
+      "home": {
+        "played": 8,
+        "points": 12,
+        "wins": 3,
+        "draws": 3,
+        "losses": 2,
+        "goalsFor": 12,
+        "goalsAgainst": 7
+      },
+      "away": {
+        "played": 7,
+        "points": 11,
+        "wins": 3,
+        "draws": 2,
+        "losses": 2,
+        "goalsFor": 13,
+        "goalsAgainst": 9
+      }
+    },
+    {
       "id": 3895707530,
       "name": "Real Sociedad",
       "home": {
@@ -157,28 +179,6 @@
         "losses": 3,
         "goalsFor": 13,
         "goalsAgainst": 12
-      }
-    },
-    {
-      "id": 3327815286,
-      "name": "Athletic Bilbao",
-      "home": {
-        "played": 8,
-        "points": 12,
-        "wins": 3,
-        "draws": 3,
-        "losses": 2,
-        "goalsFor": 12,
-        "goalsAgainst": 7
-      },
-      "away": {
-        "played": 6,
-        "points": 8,
-        "wins": 2,
-        "draws": 2,
-        "losses": 2,
-        "goalsFor": 8,
-        "goalsAgainst": 9
       }
     },
     {
@@ -273,13 +273,13 @@
       "id": 3479518012,
       "name": "Rayo Vallecano",
       "home": {
-        "played": 7,
+        "played": 8,
         "points": 13,
         "wins": 4,
         "draws": 1,
-        "losses": 2,
+        "losses": 3,
         "goalsFor": 11,
-        "goalsAgainst": 9
+        "goalsAgainst": 14
       },
       "away": {
         "played": 7,
