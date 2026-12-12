@@ -1,7 +1,7 @@
 {
   "league": "esp-la-liga",
   "season": 2026,
-  "fetchedAt": "2026-12-12T00:17:29.578411+00:00",
+  "fetchedAt": "2026-12-12T15:26:42.933144+00:00",
   "sourceUrl": "https://www.espn.com/soccer/league/_/name/esp.1",
   "license": "CC BY-SA 4.0",
   "source": "ESPN + Wikipedia",
@@ -68,7 +68,7 @@
       "id": 137796659,
       "name": "Alavés",
       "sourceId": "96",
-      "completed": 15
+      "completed": 16
     },
     {
       "id": 2618643479,
@@ -113,15 +113,15 @@
       "completed": 15
     },
     {
-      "id": 654305354,
-      "name": "Getafe",
-      "sourceId": "2922",
-      "completed": 15
-    },
-    {
       "id": 3587178228,
       "name": "Levante",
       "sourceId": "1538",
+      "completed": 16
+    },
+    {
+      "id": 654305354,
+      "name": "Getafe",
+      "sourceId": "2922",
       "completed": 15
     },
     {
@@ -4279,8 +4279,50 @@
       "goals": [],
       "firstScorer": null,
       "firstGoalStatus": "goalless"
+    },
+    {
+      "id": "401882771",
+      "date": "2026-12-12T13:00Z",
+      "home": 3587178228,
+      "away": 137796659,
+      "hg": 3,
+      "ag": 3,
+      "goals": [
+        {
+          "team": 3587178228,
+          "minute": "5",
+          "bin": 0
+        },
+        {
+          "team": 3587178228,
+          "minute": "18",
+          "bin": 1
+        },
+        {
+          "team": 3587178228,
+          "minute": "51",
+          "bin": 4
+        },
+        {
+          "team": 137796659,
+          "minute": "56",
+          "bin": 4
+        },
+        {
+          "team": 137796659,
+          "minute": "64",
+          "bin": 5
+        },
+        {
+          "team": 137796659,
+          "minute": "90+12",
+          "bin": 7
+        }
+      ],
+      "firstScorer": 3587178228,
+      "firstGoalStatus": "known"
     }
   ],
-  "completedMatches": 153,
+  "completedMatches": 154,
   "excluded": []
 }

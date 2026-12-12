@@ -1,7 +1,7 @@
 {
   "league": "esp-la-liga",
   "season": 2026,
-  "fetchedAt": "2026-12-12T00:17:29.578411+00:00",
+  "fetchedAt": "2026-12-12T15:26:42.933144+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_La_Liga",
   "license": "CC BY-SA 4.0",
   "source": "Wikipédia — colaboradores do artigo",
@@ -90,10 +90,10 @@
     {
       "id": 137796659,
       "name": "Alavés",
-      "points": 20,
-      "played": 15,
-      "goalsFor": 22,
-      "goalsAgainst": 21,
+      "points": 21,
+      "played": 16,
+      "goalsFor": 25,
+      "goalsAgainst": 24,
       "position": 9,
       "sourceId": "96"
     },
@@ -168,24 +168,24 @@
       "sourceId": "85"
     },
     {
+      "id": 3587178228,
+      "name": "Levante",
+      "points": 13,
+      "played": 16,
+      "goalsFor": 22,
+      "goalsAgainst": 30,
+      "position": 17,
+      "sourceId": "1538"
+    },
+    {
       "id": 654305354,
       "name": "Getafe",
       "points": 13,
       "played": 15,
       "goalsFor": 8,
       "goalsAgainst": 24,
-      "position": 17,
-      "sourceId": "2922"
-    },
-    {
-      "id": 3587178228,
-      "name": "Levante",
-      "points": 12,
-      "played": 15,
-      "goalsFor": 19,
-      "goalsAgainst": 27,
       "position": 18,
-      "sourceId": "1538"
+      "sourceId": "2922"
     },
     {
       "id": 1083761366,
