@@ -1,7 +1,7 @@
 {
   "league": "esp-la-liga",
   "season": 2026,
-  "fetchedAt": "2026-12-11T07:00:22.600654+00:00",
+  "fetchedAt": "2026-12-12T00:17:29.578411+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_La_Liga",
   "license": "CC BY-SA 4.0",
   "source": "Wikipédia — colaboradores do artigo",
@@ -50,8 +50,8 @@
     {
       "id": 1563710680,
       "name": "Sevilla",
-      "points": 25,
-      "played": 15,
+      "points": 26,
+      "played": 16,
       "goalsFor": 28,
       "goalsAgainst": 23,
       "position": 5,
@@ -190,8 +190,8 @@
     {
       "id": 1083761366,
       "name": "Elche",
-      "points": 11,
-      "played": 15,
+      "points": 12,
+      "played": 16,
       "goalsFor": 17,
       "goalsAgainst": 26,
       "position": 19,

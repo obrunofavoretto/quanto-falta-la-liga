@@ -1,7 +1,7 @@
 {
   "league": "esp-la-liga",
   "season": 2026,
-  "fetchedAt": "2026-12-11T07:00:22.600654+00:00",
+  "fetchedAt": "2026-12-12T00:17:29.578411+00:00",
   "sourceUrl": "https://www.espn.com/soccer/league/_/name/esp.1",
   "license": "CC BY-SA 4.0",
   "source": "ESPN + Wikipedia",
@@ -44,7 +44,7 @@
       "id": 1563710680,
       "name": "Sevilla",
       "sourceId": "243",
-      "completed": 15
+      "completed": 16
     },
     {
       "id": 3327815286,
@@ -128,7 +128,7 @@
       "id": 1083761366,
       "name": "Elche",
       "sourceId": "3751",
-      "completed": 15
+      "completed": 16
     },
     {
       "id": 1801350210,
@@ -4268,8 +4268,19 @@
       ],
       "firstScorer": 3327815286,
       "firstGoalStatus": "known"
+    },
+    {
+      "id": "401882773",
+      "date": "2026-12-11T20:00Z",
+      "home": 1083761366,
+      "away": 1563710680,
+      "hg": 0,
+      "ag": 0,
+      "goals": [],
+      "firstScorer": null,
+      "firstGoalStatus": "goalless"
     }
   ],
-  "completedMatches": 152,
+  "completedMatches": 153,
   "excluded": []
 }

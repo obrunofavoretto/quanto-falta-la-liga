@@ -1,7 +1,7 @@
 {
   "league": "esp-la-liga",
   "season": 2026,
-  "fetchedAt": "2026-12-11T07:00:22.600654+00:00",
+  "fetchedAt": "2026-12-12T00:17:29.578411+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_La_Liga",
   "license": "CC BY-SA 4.0",
   "status": "updated",
@@ -585,12 +585,25 @@
     {
       "id": 1563710680,
       "name": "Sevilla",
-      "points": 25,
-      "played": 15,
+      "points": 26,
+      "played": 16,
       "goalsFor": 28,
       "goalsAgainst": 23,
       "position": 5,
       "recent": [
+        {
+          "id": "401882773",
+          "date": 1797019200000,
+          "home": "Elche",
+          "away": "Sevilla",
+          "hg": 0,
+          "ag": 0,
+          "points": 1,
+          "opponent": "Elche",
+          "venue": "Fora",
+          "score": "0–0",
+          "round": "Rodada a confirmar"
+        },
         {
           "id": "401882778",
           "date": 1796673600000,
@@ -707,23 +720,10 @@
           "venue": "Casa",
           "score": "1–3",
           "round": "Rodada a confirmar"
-        },
-        {
-          "id": "401882873",
-          "date": 1789578000000,
-          "home": "Deportivo A Coruña",
-          "away": "Sevilla",
-          "hg": 0,
-          "ag": 1,
-          "points": 3,
-          "opponent": "Deportivo A Coruña",
-          "venue": "Fora",
-          "score": "1–0",
-          "round": "Rodada a confirmar"
         }
       ],
-      "lastMatchId": "401882778",
-      "lastMatchDate": 1796673600000,
+      "lastMatchId": "401882773",
+      "lastMatchDate": 1797019200000,
       "sourceId": "243"
     },
     {
@@ -2601,12 +2601,25 @@
     {
       "id": 1083761366,
       "name": "Elche",
-      "points": 11,
-      "played": 15,
+      "points": 12,
+      "played": 16,
       "goalsFor": 17,
       "goalsAgainst": 26,
       "position": 19,
       "recent": [
+        {
+          "id": "401882773",
+          "date": 1797019200000,
+          "home": "Elche",
+          "away": "Sevilla",
+          "hg": 0,
+          "ag": 0,
+          "points": 1,
+          "opponent": "Sevilla",
+          "venue": "Casa",
+          "score": "0–0",
+          "round": "Rodada a confirmar"
+        },
         {
           "id": "401882781",
           "date": 1796562000000,
@@ -2723,23 +2736,10 @@
           "venue": "Fora",
           "score": "3–1",
           "round": "Rodada a confirmar"
-        },
-        {
-          "id": "401882872",
-          "date": 1789500600000,
-          "home": "Elche",
-          "away": "Real Madrid",
-          "hg": 2,
-          "ag": 3,
-          "points": 0,
-          "opponent": "Real Madrid",
-          "venue": "Casa",
-          "score": "2–3",
-          "round": "Rodada a confirmar"
         }
       ],
-      "lastMatchId": "401882781",
-      "lastMatchDate": 1796562000000,
+      "lastMatchId": "401882773",
+      "lastMatchDate": 1797019200000,
       "sourceId": "3751"
     },
     {
