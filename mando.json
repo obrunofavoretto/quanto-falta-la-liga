@@ -1,7 +1,7 @@
 {
   "league": "esp-la-liga",
   "season": 2026,
-  "fetchedAt": "2026-12-12T15:26:42.933144+00:00",
+  "fetchedAt": "2026-12-13T06:17:18.319900+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_La_Liga",
   "license": "CC BY-SA 4.0",
   "teams": [
@@ -18,12 +18,12 @@
         "goalsAgainst": 11
       },
       "away": {
-        "played": 7,
-        "points": 21,
-        "wins": 7,
+        "played": 8,
+        "points": 24,
+        "wins": 8,
         "draws": 0,
         "losses": 0,
-        "goalsFor": 29,
+        "goalsFor": 35,
         "goalsAgainst": 7
       }
     },
@@ -75,13 +75,13 @@
       "id": 3843095170,
       "name": "Real Betis",
       "home": {
-        "played": 7,
-        "points": 15,
+        "played": 8,
+        "points": 16,
         "wins": 5,
-        "draws": 0,
+        "draws": 1,
         "losses": 2,
-        "goalsFor": 12,
-        "goalsAgainst": 9
+        "goalsFor": 13,
+        "goalsAgainst": 10
       },
       "away": {
         "played": 8,
@@ -113,6 +113,28 @@
         "losses": 2,
         "goalsFor": 14,
         "goalsAgainst": 14
+      }
+    },
+    {
+      "id": 4076848127,
+      "name": "Villarreal",
+      "home": {
+        "played": 8,
+        "points": 13,
+        "wins": 4,
+        "draws": 1,
+        "losses": 3,
+        "goalsFor": 13,
+        "goalsAgainst": 8
+      },
+      "away": {
+        "played": 8,
+        "points": 11,
+        "wins": 3,
+        "draws": 2,
+        "losses": 3,
+        "goalsFor": 13,
+        "goalsAgainst": 12
       }
     },
     {
@@ -160,28 +182,6 @@
       }
     },
     {
-      "id": 4076848127,
-      "name": "Villarreal",
-      "home": {
-        "played": 7,
-        "points": 10,
-        "wins": 3,
-        "draws": 1,
-        "losses": 3,
-        "goalsFor": 11,
-        "goalsAgainst": 8
-      },
-      "away": {
-        "played": 8,
-        "points": 11,
-        "wins": 3,
-        "draws": 2,
-        "losses": 3,
-        "goalsFor": 13,
-        "goalsAgainst": 12
-      }
-    },
-    {
       "id": 137796659,
       "name": "Alavés",
       "home": {
@@ -216,13 +216,13 @@
         "goalsAgainst": 15
       },
       "away": {
-        "played": 7,
-        "points": 6,
+        "played": 8,
+        "points": 7,
         "wins": 2,
-        "draws": 0,
+        "draws": 1,
         "losses": 5,
-        "goalsFor": 9,
-        "goalsAgainst": 20
+        "goalsFor": 10,
+        "goalsAgainst": 21
       }
     },
     {
@@ -282,13 +282,13 @@
         "goalsAgainst": 14
       },
       "away": {
-        "played": 7,
+        "played": 8,
         "points": 5,
         "wins": 1,
         "draws": 2,
-        "losses": 4,
+        "losses": 5,
         "goalsFor": 7,
-        "goalsAgainst": 14
+        "goalsAgainst": 16
       }
     },
     {
@@ -427,13 +427,13 @@
       "id": 1801350210,
       "name": "Málaga",
       "home": {
-        "played": 7,
+        "played": 8,
         "points": 3,
         "wins": 0,
         "draws": 3,
-        "losses": 4,
+        "losses": 5,
         "goalsFor": 9,
-        "goalsAgainst": 16
+        "goalsAgainst": 22
       },
       "away": {
         "played": 8,

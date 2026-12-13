@@ -1,7 +1,7 @@
 {
   "league": "esp-la-liga",
   "season": 2026,
-  "fetchedAt": "2026-12-12T15:26:42.933144+00:00",
+  "fetchedAt": "2026-12-13T06:17:18.319900+00:00",
   "sourceUrl": "https://www.espn.com/soccer/league/_/name/esp.1",
   "license": "CC BY-SA 4.0",
   "source": "ESPN + Wikipedia",
@@ -20,7 +20,7 @@
       "id": 418278010,
       "name": "Barcelona",
       "sourceId": "83",
-      "completed": 16
+      "completed": 17
     },
     {
       "id": 2898690600,
@@ -38,12 +38,18 @@
       "id": 3843095170,
       "name": "Real Betis",
       "sourceId": "244",
-      "completed": 15
+      "completed": 16
     },
     {
       "id": 1563710680,
       "name": "Sevilla",
       "sourceId": "243",
+      "completed": 16
+    },
+    {
+      "id": 4076848127,
+      "name": "Villarreal",
+      "sourceId": "102",
       "completed": 16
     },
     {
@@ -59,12 +65,6 @@
       "completed": 16
     },
     {
-      "id": 4076848127,
-      "name": "Villarreal",
-      "sourceId": "102",
-      "completed": 15
-    },
-    {
       "id": 137796659,
       "name": "Alavés",
       "sourceId": "96",
@@ -74,7 +74,7 @@
       "id": 2618643479,
       "name": "Racing Santander",
       "sourceId": "87",
-      "completed": 15
+      "completed": 16
     },
     {
       "id": 2721363159,
@@ -92,7 +92,7 @@
       "id": 3479518012,
       "name": "Rayo Vallecano",
       "sourceId": "101",
-      "completed": 15
+      "completed": 16
     },
     {
       "id": 3954215064,
@@ -134,7 +134,7 @@
       "id": 1801350210,
       "name": "Málaga",
       "sourceId": "99",
-      "completed": 15
+      "completed": 16
     }
   ],
   "matches": [
@@ -4321,8 +4321,94 @@
       ],
       "firstScorer": 3587178228,
       "firstGoalStatus": "known"
+    },
+    {
+      "id": "401882767",
+      "date": "2026-12-12T15:15Z",
+      "home": 4076848127,
+      "away": 3479518012,
+      "hg": 2,
+      "ag": 0,
+      "goals": [
+        {
+          "team": 4076848127,
+          "minute": "18",
+          "bin": 1
+        },
+        {
+          "team": 4076848127,
+          "minute": "90+1",
+          "bin": 7
+        }
+      ],
+      "firstScorer": 4076848127,
+      "firstGoalStatus": "known"
+    },
+    {
+      "id": "401882770",
+      "date": "2026-12-12T17:30Z",
+      "home": 1801350210,
+      "away": 418278010,
+      "hg": 0,
+      "ag": 6,
+      "goals": [
+        {
+          "team": 418278010,
+          "minute": "15",
+          "bin": 0
+        },
+        {
+          "team": 418278010,
+          "minute": "33",
+          "bin": 2
+        },
+        {
+          "team": 418278010,
+          "minute": "45+4",
+          "bin": 3
+        },
+        {
+          "team": 418278010,
+          "minute": "76",
+          "bin": 6
+        },
+        {
+          "team": 418278010,
+          "minute": "80",
+          "bin": 6
+        },
+        {
+          "team": 418278010,
+          "minute": "85",
+          "bin": 6
+        }
+      ],
+      "firstScorer": 418278010,
+      "firstGoalStatus": "known"
+    },
+    {
+      "id": "401882775",
+      "date": "2026-12-12T20:00Z",
+      "home": 3843095170,
+      "away": 2618643479,
+      "hg": 1,
+      "ag": 1,
+      "goals": [
+        {
+          "team": 2618643479,
+          "minute": "30",
+          "bin": 1
+        },
+        {
+          "team": 3843095170,
+          "minute": "66",
+          "bin": 5
+        }
+      ],
+      "firstScorer": 2618643479,
+      "firstGoalStatus": "known"
     }
   ],
-  "completedMatches": 154,
+  "completedMatches": 157,
   "excluded": []
 }

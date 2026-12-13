@@ -1,7 +1,7 @@
 {
   "league": "esp-la-liga",
   "season": 2026,
-  "fetchedAt": "2026-12-12T15:26:42.933144+00:00",
+  "fetchedAt": "2026-12-13T06:17:18.319900+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_La_Liga",
   "license": "CC BY-SA 4.0",
   "source": "Wikipédia — colaboradores do artigo",
@@ -10,9 +10,9 @@
     {
       "id": 418278010,
       "name": "Barcelona",
-      "points": 45,
-      "played": 16,
-      "goalsFor": 62,
+      "points": 48,
+      "played": 17,
+      "goalsFor": 68,
       "goalsAgainst": 18,
       "position": 1,
       "sourceId": "83"
@@ -40,10 +40,10 @@
     {
       "id": 3843095170,
       "name": "Real Betis",
-      "points": 30,
-      "played": 15,
-      "goalsFor": 27,
-      "goalsAgainst": 22,
+      "points": 31,
+      "played": 16,
+      "goalsFor": 28,
+      "goalsAgainst": 23,
       "position": 4,
       "sourceId": "244"
     },
@@ -58,13 +58,23 @@
       "sourceId": "243"
     },
     {
+      "id": 4076848127,
+      "name": "Villarreal",
+      "points": 24,
+      "played": 16,
+      "goalsFor": 26,
+      "goalsAgainst": 20,
+      "position": 6,
+      "sourceId": "102"
+    },
+    {
       "id": 3327815286,
       "name": "Athletic Bilbao",
       "points": 23,
       "played": 15,
       "goalsFor": 25,
       "goalsAgainst": 16,
-      "position": 6,
+      "position": 7,
       "sourceId": "93"
     },
     {
@@ -74,18 +84,8 @@
       "played": 16,
       "goalsFor": 26,
       "goalsAgainst": 34,
-      "position": 7,
-      "sourceId": "89"
-    },
-    {
-      "id": 4076848127,
-      "name": "Villarreal",
-      "points": 21,
-      "played": 15,
-      "goalsFor": 24,
-      "goalsAgainst": 20,
       "position": 8,
-      "sourceId": "102"
+      "sourceId": "89"
     },
     {
       "id": 137796659,
@@ -100,10 +100,10 @@
     {
       "id": 2618643479,
       "name": "Racing Santander",
-      "points": 20,
-      "played": 15,
-      "goalsFor": 24,
-      "goalsAgainst": 35,
+      "points": 21,
+      "played": 16,
+      "goalsFor": 25,
+      "goalsAgainst": 36,
       "position": 10,
       "sourceId": "87"
     },
@@ -131,9 +131,9 @@
       "id": 3479518012,
       "name": "Rayo Vallecano",
       "points": 18,
-      "played": 15,
+      "played": 16,
       "goalsFor": 18,
-      "goalsAgainst": 28,
+      "goalsAgainst": 30,
       "position": 13,
       "sourceId": "101"
     },
@@ -201,9 +201,9 @@
       "id": 1801350210,
       "name": "Málaga",
       "points": 5,
-      "played": 15,
+      "played": 16,
       "goalsFor": 13,
-      "goalsAgainst": 34,
+      "goalsAgainst": 40,
       "position": 20,
       "sourceId": "99"
     }
