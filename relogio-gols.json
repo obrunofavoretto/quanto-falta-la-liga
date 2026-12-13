@@ -1,7 +1,7 @@
 {
   "league": "esp-la-liga",
   "season": 2026,
-  "fetchedAt": "2026-12-13T06:17:18.319900+00:00",
+  "fetchedAt": "2026-12-13T22:41:33.446379+00:00",
   "sourceUrl": "https://www.espn.com/soccer/league/_/name/esp.1",
   "license": "CC BY-SA 4.0",
   "source": "ESPN + Wikipedia",
@@ -26,13 +26,13 @@
       "id": 2898690600,
       "name": "Real Madrid",
       "sourceId": "86",
-      "completed": 16
+      "completed": 17
     },
     {
       "id": 3542330727,
       "name": "Atlético Madrid",
       "sourceId": "1068",
-      "completed": 16
+      "completed": 17
     },
     {
       "id": 3843095170,
@@ -47,21 +47,21 @@
       "completed": 16
     },
     {
-      "id": 4076848127,
-      "name": "Villarreal",
-      "sourceId": "102",
-      "completed": 16
+      "id": 3895707530,
+      "name": "Real Sociedad",
+      "sourceId": "89",
+      "completed": 17
     },
     {
       "id": 3327815286,
       "name": "Athletic Bilbao",
       "sourceId": "93",
-      "completed": 15
+      "completed": 16
     },
     {
-      "id": 3895707530,
-      "name": "Real Sociedad",
-      "sourceId": "89",
+      "id": 4076848127,
+      "name": "Villarreal",
+      "sourceId": "102",
       "completed": 16
     },
     {
@@ -77,16 +77,16 @@
       "completed": 16
     },
     {
-      "id": 2721363159,
-      "name": "Osasuna",
-      "sourceId": "97",
-      "completed": 15
-    },
-    {
       "id": 3626330792,
       "name": "Deportivo A Coruña",
       "sourceId": "90",
-      "completed": 15
+      "completed": 16
+    },
+    {
+      "id": 2721363159,
+      "name": "Osasuna",
+      "sourceId": "97",
+      "completed": 16
     },
     {
       "id": 3479518012,
@@ -104,7 +104,7 @@
       "id": 2259635026,
       "name": "Valencia",
       "sourceId": "94",
-      "completed": 15
+      "completed": 16
     },
     {
       "id": 416150701,
@@ -122,7 +122,7 @@
       "id": 654305354,
       "name": "Getafe",
       "sourceId": "2922",
-      "completed": 15
+      "completed": 16
     },
     {
       "id": 1083761366,
@@ -4407,8 +4407,121 @@
       ],
       "firstScorer": 2618643479,
       "firstGoalStatus": "known"
+    },
+    {
+      "id": "401882776",
+      "date": "2026-12-13T13:00Z",
+      "home": 3542330727,
+      "away": 2259635026,
+      "hg": 2,
+      "ag": 2,
+      "goals": [
+        {
+          "team": 3542330727,
+          "minute": "18",
+          "bin": 1
+        },
+        {
+          "team": 2259635026,
+          "minute": "29",
+          "bin": 1
+        },
+        {
+          "team": 3542330727,
+          "minute": "34",
+          "bin": 2
+        },
+        {
+          "team": 2259635026,
+          "minute": "44",
+          "bin": 2
+        }
+      ],
+      "firstScorer": 3542330727,
+      "firstGoalStatus": "known"
+    },
+    {
+      "id": "401882774",
+      "date": "2026-12-13T15:15Z",
+      "home": 3626330792,
+      "away": 3327815286,
+      "hg": 1,
+      "ag": 1,
+      "goals": [
+        {
+          "team": 3626330792,
+          "minute": "19",
+          "bin": 1
+        },
+        {
+          "team": 3327815286,
+          "minute": "85",
+          "bin": 6
+        }
+      ],
+      "firstScorer": 3626330792,
+      "firstGoalStatus": "known"
+    },
+    {
+      "id": "401882768",
+      "date": "2026-12-13T17:30Z",
+      "home": 3895707530,
+      "away": 654305354,
+      "hg": 2,
+      "ag": 0,
+      "goals": [
+        {
+          "team": 3895707530,
+          "minute": "36",
+          "bin": 2
+        },
+        {
+          "team": 3895707530,
+          "minute": "63",
+          "bin": 5
+        }
+      ],
+      "firstScorer": 3895707530,
+      "firstGoalStatus": "known"
+    },
+    {
+      "id": "401882769",
+      "date": "2026-12-13T20:00Z",
+      "home": 2898690600,
+      "away": 2721363159,
+      "hg": 5,
+      "ag": 0,
+      "goals": [
+        {
+          "team": 2898690600,
+          "minute": "23",
+          "bin": 1
+        },
+        {
+          "team": 2898690600,
+          "minute": "51",
+          "bin": 4
+        },
+        {
+          "team": 2898690600,
+          "minute": "69",
+          "bin": 5
+        },
+        {
+          "team": 2898690600,
+          "minute": "77",
+          "bin": 6
+        },
+        {
+          "team": 2898690600,
+          "minute": "87",
+          "bin": 6
+        }
+      ],
+      "firstScorer": 2898690600,
+      "firstGoalStatus": "known"
     }
   ],
-  "completedMatches": 157,
+  "completedMatches": 161,
   "excluded": []
 }
