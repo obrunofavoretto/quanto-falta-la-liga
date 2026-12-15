@@ -1,7 +1,7 @@
 {
   "league": "esp-la-liga",
   "season": 2026,
-  "fetchedAt": "2026-12-14T10:32:50.968467+00:00",
+  "fetchedAt": "2026-12-15T08:22:39.019718+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_La_Liga",
   "license": "CC BY-SA 4.0",
   "source": "Wikipédia — colaboradores do artigo",
@@ -128,24 +128,24 @@
       "sourceId": "97"
     },
     {
+      "id": 3954215064,
+      "name": "Espanyol",
+      "points": 18,
+      "played": 16,
+      "goalsFor": 17,
+      "goalsAgainst": 17,
+      "position": 13,
+      "sourceId": "88"
+    },
+    {
       "id": 3479518012,
       "name": "Rayo Vallecano",
       "points": 18,
       "played": 16,
       "goalsFor": 18,
       "goalsAgainst": 30,
-      "position": 13,
-      "sourceId": "101"
-    },
-    {
-      "id": 3954215064,
-      "name": "Espanyol",
-      "points": 17,
-      "played": 15,
-      "goalsFor": 16,
-      "goalsAgainst": 16,
       "position": 14,
-      "sourceId": "88"
+      "sourceId": "101"
     },
     {
       "id": 2259635026,
@@ -160,10 +160,10 @@
     {
       "id": 416150701,
       "name": "Celta Vigo",
-      "points": 13,
-      "played": 15,
-      "goalsFor": 13,
-      "goalsAgainst": 18,
+      "points": 14,
+      "played": 16,
+      "goalsFor": 14,
+      "goalsAgainst": 19,
       "position": 16,
       "sourceId": "85"
     },

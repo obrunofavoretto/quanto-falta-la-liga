@@ -1,7 +1,7 @@
 {
   "league": "esp-la-liga",
   "season": 2026,
-  "fetchedAt": "2026-12-14T10:32:50.968467+00:00",
+  "fetchedAt": "2026-12-15T08:22:39.019718+00:00",
   "sourceUrl": "https://www.espn.com/soccer/league/_/name/esp.1",
   "license": "CC BY-SA 4.0",
   "source": "ESPN + Wikipedia",
@@ -89,16 +89,16 @@
       "completed": 16
     },
     {
+      "id": 3954215064,
+      "name": "Espanyol",
+      "sourceId": "88",
+      "completed": 16
+    },
+    {
       "id": 3479518012,
       "name": "Rayo Vallecano",
       "sourceId": "101",
       "completed": 16
-    },
-    {
-      "id": 3954215064,
-      "name": "Espanyol",
-      "sourceId": "88",
-      "completed": 15
     },
     {
       "id": 2259635026,
@@ -110,7 +110,7 @@
       "id": 416150701,
       "name": "Celta Vigo",
       "sourceId": "85",
-      "completed": 15
+      "completed": 16
     },
     {
       "id": 3587178228,
@@ -4520,8 +4520,30 @@
       ],
       "firstScorer": 2898690600,
       "firstGoalStatus": "known"
+    },
+    {
+      "id": "401882772",
+      "date": "2026-12-14T20:00Z",
+      "home": 3954215064,
+      "away": 416150701,
+      "hg": 1,
+      "ag": 1,
+      "goals": [
+        {
+          "team": 3954215064,
+          "minute": "16",
+          "bin": 1
+        },
+        {
+          "team": 416150701,
+          "minute": "84",
+          "bin": 6
+        }
+      ],
+      "firstScorer": 3954215064,
+      "firstGoalStatus": "known"
     }
   ],
-  "completedMatches": 161,
+  "completedMatches": 162,
   "excluded": []
 }
