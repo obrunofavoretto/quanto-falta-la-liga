@@ -1,7 +1,7 @@
 {
   "league": "esp-la-liga",
   "season": 2026,
-  "fetchedAt": "2026-12-19T18:10:08.436587+00:00",
+  "fetchedAt": "2026-12-19T21:56:06.635131+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_La_Liga",
   "license": "CC BY-SA 4.0",
   "source": "Wikipédia — colaboradores do artigo",
@@ -58,13 +58,23 @@
       "sourceId": "243"
     },
     {
+      "id": 4076848127,
+      "name": "Villarreal",
+      "points": 27,
+      "played": 17,
+      "goalsFor": 29,
+      "goalsAgainst": 21,
+      "position": 6,
+      "sourceId": "102"
+    },
+    {
       "id": 3895707530,
       "name": "Real Sociedad",
       "points": 25,
       "played": 17,
       "goalsFor": 28,
       "goalsAgainst": 34,
-      "position": 6,
+      "position": 7,
       "sourceId": "89"
     },
     {
@@ -74,18 +84,8 @@
       "played": 16,
       "goalsFor": 26,
       "goalsAgainst": 17,
-      "position": 7,
-      "sourceId": "93"
-    },
-    {
-      "id": 4076848127,
-      "name": "Villarreal",
-      "points": 24,
-      "played": 16,
-      "goalsFor": 26,
-      "goalsAgainst": 20,
       "position": 8,
-      "sourceId": "102"
+      "sourceId": "93"
     },
     {
       "id": 3954215064,
@@ -131,9 +131,9 @@
       "id": 2721363159,
       "name": "Osasuna",
       "points": 19,
-      "played": 16,
-      "goalsFor": 16,
-      "goalsAgainst": 29,
+      "played": 17,
+      "goalsFor": 17,
+      "goalsAgainst": 32,
       "position": 13,
       "sourceId": "97"
     },

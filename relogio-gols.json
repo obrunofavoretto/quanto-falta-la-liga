@@ -1,7 +1,7 @@
 {
   "league": "esp-la-liga",
   "season": 2026,
-  "fetchedAt": "2026-12-19T18:10:08.436587+00:00",
+  "fetchedAt": "2026-12-19T21:56:06.635131+00:00",
   "sourceUrl": "https://www.espn.com/soccer/league/_/name/esp.1",
   "license": "CC BY-SA 4.0",
   "source": "ESPN + Wikipedia",
@@ -47,6 +47,12 @@
       "completed": 17
     },
     {
+      "id": 4076848127,
+      "name": "Villarreal",
+      "sourceId": "102",
+      "completed": 17
+    },
+    {
       "id": 3895707530,
       "name": "Real Sociedad",
       "sourceId": "89",
@@ -56,12 +62,6 @@
       "id": 3327815286,
       "name": "Athletic Bilbao",
       "sourceId": "93",
-      "completed": 16
-    },
-    {
-      "id": 4076848127,
-      "name": "Villarreal",
-      "sourceId": "102",
       "completed": 16
     },
     {
@@ -92,7 +92,7 @@
       "id": 2721363159,
       "name": "Osasuna",
       "sourceId": "97",
-      "completed": 16
+      "completed": 17
     },
     {
       "id": 3479518012,
@@ -4596,8 +4596,40 @@
       ],
       "firstScorer": 3954215064,
       "firstGoalStatus": "known"
+    },
+    {
+      "id": "401882760",
+      "date": "2026-12-19T17:30Z",
+      "home": 2721363159,
+      "away": 4076848127,
+      "hg": 1,
+      "ag": 3,
+      "goals": [
+        {
+          "team": 2721363159,
+          "minute": "5",
+          "bin": 0
+        },
+        {
+          "team": 4076848127,
+          "minute": "8",
+          "bin": 0
+        },
+        {
+          "team": 4076848127,
+          "minute": "31",
+          "bin": 2
+        },
+        {
+          "team": 4076848127,
+          "minute": "35",
+          "bin": 2
+        }
+      ],
+      "firstScorer": 2721363159,
+      "firstGoalStatus": "known"
     }
   ],
-  "completedMatches": 164,
+  "completedMatches": 165,
   "excluded": []
 }
