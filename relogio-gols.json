@@ -1,7 +1,7 @@
 {
   "league": "esp-la-liga",
   "season": 2026,
-  "fetchedAt": "2026-12-19T13:55:18.610340+00:00",
+  "fetchedAt": "2026-12-19T18:10:08.436587+00:00",
   "sourceUrl": "https://www.espn.com/soccer/league/_/name/esp.1",
   "license": "CC BY-SA 4.0",
   "source": "ESPN + Wikipedia",
@@ -44,7 +44,7 @@
       "id": 1563710680,
       "name": "Sevilla",
       "sourceId": "243",
-      "completed": 16
+      "completed": 17
     },
     {
       "id": 3895707530,
@@ -65,6 +65,12 @@
       "completed": 16
     },
     {
+      "id": 3954215064,
+      "name": "Espanyol",
+      "sourceId": "88",
+      "completed": 17
+    },
+    {
       "id": 137796659,
       "name": "Alavés",
       "sourceId": "96",
@@ -74,7 +80,7 @@
       "id": 2618643479,
       "name": "Racing Santander",
       "sourceId": "87",
-      "completed": 16
+      "completed": 17
     },
     {
       "id": 3626330792,
@@ -89,12 +95,6 @@
       "completed": 16
     },
     {
-      "id": 3954215064,
-      "name": "Espanyol",
-      "sourceId": "88",
-      "completed": 16
-    },
-    {
       "id": 3479518012,
       "name": "Rayo Vallecano",
       "sourceId": "101",
@@ -104,7 +104,7 @@
       "id": 2259635026,
       "name": "Valencia",
       "sourceId": "94",
-      "completed": 16
+      "completed": 17
     },
     {
       "id": 416150701,
@@ -4542,8 +4542,62 @@
       ],
       "firstScorer": 3954215064,
       "firstGoalStatus": "known"
+    },
+    {
+      "id": "401882758",
+      "date": "2026-12-19T13:00Z",
+      "home": 1563710680,
+      "away": 2618643479,
+      "hg": 4,
+      "ag": 0,
+      "goals": [
+        {
+          "team": 1563710680,
+          "minute": "14",
+          "bin": 0
+        },
+        {
+          "team": 1563710680,
+          "minute": "34",
+          "bin": 2
+        },
+        {
+          "team": 1563710680,
+          "minute": "83",
+          "bin": 6
+        },
+        {
+          "team": 1563710680,
+          "minute": "90",
+          "bin": 6
+        }
+      ],
+      "firstScorer": 1563710680,
+      "firstGoalStatus": "known"
+    },
+    {
+      "id": "401882757",
+      "date": "2026-12-19T15:15Z",
+      "home": 2259635026,
+      "away": 3954215064,
+      "hg": 0,
+      "ag": 2,
+      "goals": [
+        {
+          "team": 3954215064,
+          "minute": "9",
+          "bin": 0
+        },
+        {
+          "team": 3954215064,
+          "minute": "45+1",
+          "bin": 3
+        }
+      ],
+      "firstScorer": 3954215064,
+      "firstGoalStatus": "known"
     }
   ],
-  "completedMatches": 162,
+  "completedMatches": 164,
   "excluded": []
 }

@@ -1,7 +1,7 @@
 {
   "league": "esp-la-liga",
   "season": 2026,
-  "fetchedAt": "2026-12-19T13:55:18.610340+00:00",
+  "fetchedAt": "2026-12-19T18:10:08.436587+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_La_Liga",
   "license": "CC BY-SA 4.0",
   "teams": [
@@ -97,12 +97,12 @@
       "id": 1563710680,
       "name": "Sevilla",
       "home": {
-        "played": 8,
-        "points": 14,
-        "wins": 4,
+        "played": 9,
+        "points": 17,
+        "wins": 5,
         "draws": 2,
         "losses": 2,
-        "goalsFor": 14,
+        "goalsFor": 18,
         "goalsAgainst": 9
       },
       "away": {
@@ -182,6 +182,28 @@
       }
     },
     {
+      "id": 3954215064,
+      "name": "Espanyol",
+      "home": {
+        "played": 8,
+        "points": 7,
+        "wins": 1,
+        "draws": 4,
+        "losses": 3,
+        "goalsFor": 7,
+        "goalsAgainst": 8
+      },
+      "away": {
+        "played": 9,
+        "points": 14,
+        "wins": 4,
+        "draws": 2,
+        "losses": 3,
+        "goalsFor": 12,
+        "goalsAgainst": 9
+      }
+    },
+    {
       "id": 137796659,
       "name": "Alavés",
       "home": {
@@ -216,13 +238,13 @@
         "goalsAgainst": 15
       },
       "away": {
-        "played": 8,
+        "played": 9,
         "points": 7,
         "wins": 2,
         "draws": 1,
-        "losses": 5,
+        "losses": 6,
         "goalsFor": 10,
-        "goalsAgainst": 21
+        "goalsAgainst": 25
       }
     },
     {
@@ -270,28 +292,6 @@
       }
     },
     {
-      "id": 3954215064,
-      "name": "Espanyol",
-      "home": {
-        "played": 8,
-        "points": 7,
-        "wins": 1,
-        "draws": 4,
-        "losses": 3,
-        "goalsFor": 7,
-        "goalsAgainst": 8
-      },
-      "away": {
-        "played": 8,
-        "points": 11,
-        "wins": 3,
-        "draws": 2,
-        "losses": 3,
-        "goalsFor": 10,
-        "goalsAgainst": 9
-      }
-    },
-    {
       "id": 3479518012,
       "name": "Rayo Vallecano",
       "home": {
@@ -317,13 +317,13 @@
       "id": 2259635026,
       "name": "Valencia",
       "home": {
-        "played": 8,
+        "played": 9,
         "points": 3,
         "wins": 0,
         "draws": 3,
-        "losses": 5,
+        "losses": 6,
         "goalsFor": 4,
-        "goalsAgainst": 15
+        "goalsAgainst": 17
       },
       "away": {
         "played": 8,
