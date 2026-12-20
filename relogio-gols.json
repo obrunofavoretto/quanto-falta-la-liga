@@ -1,7 +1,7 @@
 {
   "league": "esp-la-liga",
   "season": 2026,
-  "fetchedAt": "2026-12-20T16:59:55.196262+00:00",
+  "fetchedAt": "2026-12-20T20:29:23.239236+00:00",
   "sourceUrl": "https://www.espn.com/soccer/league/_/name/esp.1",
   "license": "CC BY-SA 4.0",
   "source": "ESPN + Wikipedia",
@@ -32,7 +32,7 @@
       "id": 3542330727,
       "name": "Atlético Madrid",
       "sourceId": "1068",
-      "completed": 17
+      "completed": 18
     },
     {
       "id": 3843095170,
@@ -65,16 +65,16 @@
       "completed": 16
     },
     {
+      "id": 137796659,
+      "name": "Alavés",
+      "sourceId": "96",
+      "completed": 17
+    },
+    {
       "id": 3954215064,
       "name": "Espanyol",
       "sourceId": "88",
       "completed": 17
-    },
-    {
-      "id": 137796659,
-      "name": "Alavés",
-      "sourceId": "96",
-      "completed": 16
     },
     {
       "id": 3479518012,
@@ -107,28 +107,28 @@
       "completed": 17
     },
     {
+      "id": 654305354,
+      "name": "Getafe",
+      "sourceId": "2922",
+      "completed": 17
+    },
+    {
       "id": 416150701,
       "name": "Celta Vigo",
       "sourceId": "85",
-      "completed": 16
+      "completed": 17
     },
     {
       "id": 3587178228,
       "name": "Levante",
       "sourceId": "1538",
-      "completed": 16
-    },
-    {
-      "id": 654305354,
-      "name": "Getafe",
-      "sourceId": "2922",
-      "completed": 16
+      "completed": 17
     },
     {
       "id": 1083761366,
       "name": "Elche",
       "sourceId": "3751",
-      "completed": 16
+      "completed": 17
     },
     {
       "id": 1801350210,
@@ -4692,8 +4692,69 @@
       ],
       "firstScorer": 1801350210,
       "firstGoalStatus": "known"
+    },
+    {
+      "id": "401882764",
+      "date": "2026-12-20T15:15Z",
+      "home": 416150701,
+      "away": 3542330727,
+      "hg": 0,
+      "ag": 2,
+      "goals": [
+        {
+          "team": 3542330727,
+          "minute": "45+2",
+          "bin": 3
+        },
+        {
+          "team": 3542330727,
+          "minute": "84",
+          "bin": 6
+        }
+      ],
+      "firstScorer": 3542330727,
+      "firstGoalStatus": "known"
+    },
+    {
+      "id": "401882761",
+      "date": "2026-12-20T17:30Z",
+      "home": 654305354,
+      "away": 3587178228,
+      "hg": 1,
+      "ag": 0,
+      "goals": [
+        {
+          "team": 654305354,
+          "minute": "90+1",
+          "bin": 7
+        }
+      ],
+      "firstScorer": 654305354,
+      "firstGoalStatus": "known"
+    },
+    {
+      "id": "401882766",
+      "date": "2026-12-20T17:30Z",
+      "home": 137796659,
+      "away": 1083761366,
+      "hg": 2,
+      "ag": 0,
+      "goals": [
+        {
+          "team": 137796659,
+          "minute": "59",
+          "bin": 4
+        },
+        {
+          "team": 137796659,
+          "minute": "71",
+          "bin": 5
+        }
+      ],
+      "firstScorer": 137796659,
+      "firstGoalStatus": "known"
     }
   ],
-  "completedMatches": 167,
+  "completedMatches": 170,
   "excluded": []
 }
