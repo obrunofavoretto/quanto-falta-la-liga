@@ -1,7 +1,7 @@
 {
   "league": "esp-la-liga",
   "season": 2026,
-  "fetchedAt": "2026-12-20T11:47:51.246252+00:00",
+  "fetchedAt": "2026-12-20T16:59:55.196262+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_La_Liga",
   "license": "CC BY-SA 4.0",
   "teams": [
@@ -226,6 +226,28 @@
       }
     },
     {
+      "id": 3479518012,
+      "name": "Rayo Vallecano",
+      "home": {
+        "played": 9,
+        "points": 16,
+        "wins": 5,
+        "draws": 1,
+        "losses": 3,
+        "goalsFor": 14,
+        "goalsAgainst": 16
+      },
+      "away": {
+        "played": 8,
+        "points": 5,
+        "wins": 1,
+        "draws": 2,
+        "losses": 5,
+        "goalsFor": 7,
+        "goalsAgainst": 16
+      }
+    },
+    {
       "id": 2618643479,
       "name": "Racing Santander",
       "home": {
@@ -289,28 +311,6 @@
         "losses": 6,
         "goalsFor": 8,
         "goalsAgainst": 25
-      }
-    },
-    {
-      "id": 3479518012,
-      "name": "Rayo Vallecano",
-      "home": {
-        "played": 8,
-        "points": 13,
-        "wins": 4,
-        "draws": 1,
-        "losses": 3,
-        "goalsFor": 11,
-        "goalsAgainst": 14
-      },
-      "away": {
-        "played": 8,
-        "points": 5,
-        "wins": 1,
-        "draws": 2,
-        "losses": 5,
-        "goalsFor": 7,
-        "goalsAgainst": 16
       }
     },
     {
@@ -436,13 +436,13 @@
         "goalsAgainst": 22
       },
       "away": {
-        "played": 8,
+        "played": 9,
         "points": 2,
         "wins": 0,
         "draws": 2,
-        "losses": 6,
-        "goalsFor": 4,
-        "goalsAgainst": 18
+        "losses": 7,
+        "goalsFor": 6,
+        "goalsAgainst": 21
       }
     }
   ]

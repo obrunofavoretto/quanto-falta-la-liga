@@ -1,7 +1,7 @@
 {
   "league": "esp-la-liga",
   "season": 2026,
-  "fetchedAt": "2026-12-20T11:47:51.246252+00:00",
+  "fetchedAt": "2026-12-20T16:59:55.196262+00:00",
   "sourceUrl": "https://www.espn.com/soccer/league/_/name/esp.1",
   "license": "CC BY-SA 4.0",
   "source": "ESPN + Wikipedia",
@@ -77,6 +77,12 @@
       "completed": 16
     },
     {
+      "id": 3479518012,
+      "name": "Rayo Vallecano",
+      "sourceId": "101",
+      "completed": 17
+    },
+    {
       "id": 2618643479,
       "name": "Racing Santander",
       "sourceId": "87",
@@ -93,12 +99,6 @@
       "name": "Osasuna",
       "sourceId": "97",
       "completed": 17
-    },
-    {
-      "id": 3479518012,
-      "name": "Rayo Vallecano",
-      "sourceId": "101",
-      "completed": 16
     },
     {
       "id": 2259635026,
@@ -134,7 +134,7 @@
       "id": 1801350210,
       "name": "Málaga",
       "sourceId": "99",
-      "completed": 16
+      "completed": 17
     }
   ],
   "matches": [
@@ -4655,8 +4655,45 @@
       ],
       "firstScorer": 418278010,
       "firstGoalStatus": "known"
+    },
+    {
+      "id": "401882759",
+      "date": "2026-12-20T13:00Z",
+      "home": 3479518012,
+      "away": 1801350210,
+      "hg": 3,
+      "ag": 2,
+      "goals": [
+        {
+          "team": 1801350210,
+          "minute": "3",
+          "bin": 0
+        },
+        {
+          "team": 3479518012,
+          "minute": "23",
+          "bin": 1
+        },
+        {
+          "team": 3479518012,
+          "minute": "50",
+          "bin": 4
+        },
+        {
+          "team": 3479518012,
+          "minute": "52",
+          "bin": 4
+        },
+        {
+          "team": 1801350210,
+          "minute": "82",
+          "bin": 6
+        }
+      ],
+      "firstScorer": 1801350210,
+      "firstGoalStatus": "known"
     }
   ],
-  "completedMatches": 166,
+  "completedMatches": 167,
   "excluded": []
 }

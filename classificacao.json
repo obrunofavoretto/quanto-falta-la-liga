@@ -1,7 +1,7 @@
 {
   "league": "esp-la-liga",
   "season": 2026,
-  "fetchedAt": "2026-12-20T11:47:51.246252+00:00",
+  "fetchedAt": "2026-12-20T16:59:55.196262+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_La_Liga",
   "license": "CC BY-SA 4.0",
   "source": "Wikipédia — colaboradores do artigo",
@@ -108,13 +108,23 @@
       "sourceId": "96"
     },
     {
+      "id": 3479518012,
+      "name": "Rayo Vallecano",
+      "points": 21,
+      "played": 17,
+      "goalsFor": 21,
+      "goalsAgainst": 32,
+      "position": 11,
+      "sourceId": "101"
+    },
+    {
       "id": 2618643479,
       "name": "Racing Santander",
       "points": 21,
       "played": 17,
       "goalsFor": 25,
       "goalsAgainst": 40,
-      "position": 11,
+      "position": 12,
       "sourceId": "87"
     },
     {
@@ -124,7 +134,7 @@
       "played": 16,
       "goalsFor": 20,
       "goalsAgainst": 24,
-      "position": 12,
+      "position": 13,
       "sourceId": "90"
     },
     {
@@ -134,18 +144,8 @@
       "played": 17,
       "goalsFor": 17,
       "goalsAgainst": 32,
-      "position": 13,
-      "sourceId": "97"
-    },
-    {
-      "id": 3479518012,
-      "name": "Rayo Vallecano",
-      "points": 18,
-      "played": 16,
-      "goalsFor": 18,
-      "goalsAgainst": 30,
       "position": 14,
-      "sourceId": "101"
+      "sourceId": "97"
     },
     {
       "id": 2259635026,
@@ -201,9 +201,9 @@
       "id": 1801350210,
       "name": "Málaga",
       "points": 5,
-      "played": 16,
-      "goalsFor": 13,
-      "goalsAgainst": 40,
+      "played": 17,
+      "goalsFor": 15,
+      "goalsAgainst": 43,
       "position": 20,
       "sourceId": "99"
     }
