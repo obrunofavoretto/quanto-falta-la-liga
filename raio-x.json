@@ -1,7 +1,7 @@
 {
   "league": "esp-la-liga",
   "season": 2026,
-  "fetchedAt": "2026-12-19T21:56:06.635131+00:00",
+  "fetchedAt": "2026-12-20T00:34:31.710966+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_La_Liga",
   "license": "CC BY-SA 4.0",
   "status": "updated",
@@ -9,12 +9,25 @@
     {
       "id": 418278010,
       "name": "Barcelona",
-      "points": 48,
-      "played": 17,
-      "goalsFor": 68,
+      "points": 51,
+      "played": 18,
+      "goalsFor": 71,
       "goalsAgainst": 18,
       "position": 1,
       "recent": [
+        {
+          "id": "401882762",
+          "date": 1797710400000,
+          "home": "Barcelona",
+          "away": "Real Sociedad",
+          "hg": 3,
+          "ag": 0,
+          "points": 3,
+          "opponent": "Real Sociedad",
+          "venue": "Casa",
+          "score": "3–0",
+          "round": "Rodada a confirmar"
+        },
         {
           "id": "401882770",
           "date": 1797096600000,
@@ -131,23 +144,10 @@
           "venue": "Fora",
           "score": "5–2",
           "round": "Rodada a confirmar"
-        },
-        {
-          "id": "401882853",
-          "date": 1791649800000,
-          "home": "Barcelona",
-          "away": "Getafe",
-          "hg": 3,
-          "ag": 0,
-          "points": 3,
-          "opponent": "Getafe",
-          "venue": "Casa",
-          "score": "3–0",
-          "round": "Rodada a confirmar"
         }
       ],
-      "lastMatchId": "401882770",
-      "lastMatchDate": 1797096600000,
+      "lastMatchId": "401882762",
+      "lastMatchDate": 1797710400000,
       "sourceId": "83"
     },
     {
@@ -874,11 +874,24 @@
       "id": 3895707530,
       "name": "Real Sociedad",
       "points": 25,
-      "played": 17,
+      "played": 18,
       "goalsFor": 28,
-      "goalsAgainst": 34,
+      "goalsAgainst": 37,
       "position": 7,
       "recent": [
+        {
+          "id": "401882762",
+          "date": 1797710400000,
+          "home": "Barcelona",
+          "away": "Real Sociedad",
+          "hg": 3,
+          "ag": 0,
+          "points": 0,
+          "opponent": "Barcelona",
+          "venue": "Fora",
+          "score": "0–3",
+          "round": "Rodada a confirmar"
+        },
         {
           "id": "401882768",
           "date": 1797183000000,
@@ -995,23 +1008,10 @@
           "venue": "Fora",
           "score": "5–2",
           "round": "Rodada a confirmar"
-        },
-        {
-          "id": "401882847",
-          "date": 1791728100000,
-          "home": "Real Sociedad",
-          "away": "Deportivo A Coruña",
-          "hg": 3,
-          "ag": 2,
-          "points": 3,
-          "opponent": "Deportivo A Coruña",
-          "venue": "Casa",
-          "score": "3–2",
-          "round": "Rodada a confirmar"
         }
       ],
-      "lastMatchId": "401882768",
-      "lastMatchDate": 1797183000000,
+      "lastMatchId": "401882762",
+      "lastMatchDate": 1797710400000,
       "sourceId": "89"
     },
     {
@@ -2900,14 +2900,6 @@
       "id": "418278010-1563710680",
       "home": 418278010,
       "away": 1563710680,
-      "date": null,
-      "round": "Rodada a confirmar",
-      "status": "pending"
-    },
-    {
-      "id": "418278010-3895707530",
-      "home": 418278010,
-      "away": 3895707530,
       "date": null,
       "round": "Rodada a confirmar",
       "status": "pending"

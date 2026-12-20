@@ -1,7 +1,7 @@
 {
   "league": "esp-la-liga",
   "season": 2026,
-  "fetchedAt": "2026-12-19T21:56:06.635131+00:00",
+  "fetchedAt": "2026-12-20T00:34:31.710966+00:00",
   "sourceUrl": "https://www.espn.com/soccer/league/_/name/esp.1",
   "license": "CC BY-SA 4.0",
   "source": "ESPN + Wikipedia",
@@ -20,7 +20,7 @@
       "id": 418278010,
       "name": "Barcelona",
       "sourceId": "83",
-      "completed": 17
+      "completed": 18
     },
     {
       "id": 2898690600,
@@ -56,7 +56,7 @@
       "id": 3895707530,
       "name": "Real Sociedad",
       "sourceId": "89",
-      "completed": 17
+      "completed": 18
     },
     {
       "id": 3327815286,
@@ -4628,8 +4628,35 @@
       ],
       "firstScorer": 2721363159,
       "firstGoalStatus": "known"
+    },
+    {
+      "id": "401882762",
+      "date": "2026-12-19T20:00Z",
+      "home": 418278010,
+      "away": 3895707530,
+      "hg": 3,
+      "ag": 0,
+      "goals": [
+        {
+          "team": 418278010,
+          "minute": "1",
+          "bin": 0
+        },
+        {
+          "team": 418278010,
+          "minute": "5",
+          "bin": 0
+        },
+        {
+          "team": 418278010,
+          "minute": "51",
+          "bin": 4
+        }
+      ],
+      "firstScorer": 418278010,
+      "firstGoalStatus": "known"
     }
   ],
-  "completedMatches": 165,
+  "completedMatches": 166,
   "excluded": []
 }

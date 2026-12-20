@@ -1,7 +1,7 @@
 {
   "league": "esp-la-liga",
   "season": 2026,
-  "fetchedAt": "2026-12-19T21:56:06.635131+00:00",
+  "fetchedAt": "2026-12-20T00:34:31.710966+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_La_Liga",
   "license": "CC BY-SA 4.0",
   "source": "Wikipédia — colaboradores do artigo",
@@ -10,9 +10,9 @@
     {
       "id": 418278010,
       "name": "Barcelona",
-      "points": 48,
-      "played": 17,
-      "goalsFor": 68,
+      "points": 51,
+      "played": 18,
+      "goalsFor": 71,
       "goalsAgainst": 18,
       "position": 1,
       "sourceId": "83"
@@ -71,9 +71,9 @@
       "id": 3895707530,
       "name": "Real Sociedad",
       "points": 25,
-      "played": 17,
+      "played": 18,
       "goalsFor": 28,
-      "goalsAgainst": 34,
+      "goalsAgainst": 37,
       "position": 7,
       "sourceId": "89"
     },
