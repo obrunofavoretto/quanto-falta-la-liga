@@ -1,7 +1,7 @@
 {
   "league": "esp-la-liga",
   "season": 2026,
-  "fetchedAt": "2026-12-20T20:29:23.239236+00:00",
+  "fetchedAt": "2026-12-21T00:16:36.237757+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_La_Liga",
   "license": "CC BY-SA 4.0",
   "status": "updated",
@@ -153,12 +153,25 @@
     {
       "id": 2898690600,
       "name": "Real Madrid",
-      "points": 40,
-      "played": 17,
-      "goalsFor": 44,
+      "points": 43,
+      "played": 18,
+      "goalsFor": 47,
       "goalsAgainst": 14,
       "position": 2,
       "recent": [
+        {
+          "id": "401882763",
+          "date": 1797796800000,
+          "home": "Deportivo A Coruña",
+          "away": "Real Madrid",
+          "hg": 0,
+          "ag": 3,
+          "points": 3,
+          "opponent": "Deportivo A Coruña",
+          "venue": "Fora",
+          "score": "3–0",
+          "round": "Rodada a confirmar"
+        },
         {
           "id": "401882769",
           "date": 1797192000000,
@@ -275,23 +288,10 @@
           "venue": "Casa",
           "score": "4–1",
           "round": "Rodada a confirmar"
-        },
-        {
-          "id": "401882848",
-          "date": 1791658800000,
-          "home": "Real Madrid",
-          "away": "Villarreal",
-          "hg": 1,
-          "ag": 0,
-          "points": 3,
-          "opponent": "Villarreal",
-          "venue": "Casa",
-          "score": "1–0",
-          "round": "Rodada a confirmar"
         }
       ],
-      "lastMatchId": "401882769",
-      "lastMatchDate": 1797192000000,
+      "lastMatchId": "401882763",
+      "lastMatchDate": 1797796800000,
       "sourceId": "86"
     },
     {
@@ -1738,11 +1738,24 @@
       "id": 3626330792,
       "name": "Deportivo A Coruña",
       "points": 19,
-      "played": 16,
+      "played": 17,
       "goalsFor": 20,
-      "goalsAgainst": 24,
+      "goalsAgainst": 27,
       "position": 13,
       "recent": [
+        {
+          "id": "401882763",
+          "date": 1797796800000,
+          "home": "Deportivo A Coruña",
+          "away": "Real Madrid",
+          "hg": 0,
+          "ag": 3,
+          "points": 0,
+          "opponent": "Real Madrid",
+          "venue": "Casa",
+          "score": "0–3",
+          "round": "Rodada a confirmar"
+        },
         {
           "id": "401882774",
           "date": 1797174900000,
@@ -1859,23 +1872,10 @@
           "venue": "Fora",
           "score": "2–3",
           "round": "Rodada a confirmar"
-        },
-        {
-          "id": "401882863",
-          "date": 1789921800000,
-          "home": "Deportivo A Coruña",
-          "away": "Real Betis",
-          "hg": 1,
-          "ag": 1,
-          "points": 1,
-          "opponent": "Real Betis",
-          "venue": "Casa",
-          "score": "1–1",
-          "round": "Rodada a confirmar"
         }
       ],
-      "lastMatchId": "401882774",
-      "lastMatchDate": 1797174900000,
+      "lastMatchId": "401882763",
+      "lastMatchDate": 1797796800000,
       "sourceId": "90"
     },
     {
@@ -3892,14 +3892,6 @@
       "id": "2618643479-1801350210",
       "home": 2618643479,
       "away": 1801350210,
-      "date": null,
-      "round": "Rodada a confirmar",
-      "status": "pending"
-    },
-    {
-      "id": "3626330792-2898690600",
-      "home": 3626330792,
-      "away": 2898690600,
       "date": null,
       "round": "Rodada a confirmar",
       "status": "pending"

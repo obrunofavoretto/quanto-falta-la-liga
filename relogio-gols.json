@@ -1,7 +1,7 @@
 {
   "league": "esp-la-liga",
   "season": 2026,
-  "fetchedAt": "2026-12-20T20:29:23.239236+00:00",
+  "fetchedAt": "2026-12-21T00:16:36.237757+00:00",
   "sourceUrl": "https://www.espn.com/soccer/league/_/name/esp.1",
   "license": "CC BY-SA 4.0",
   "source": "ESPN + Wikipedia",
@@ -26,7 +26,7 @@
       "id": 2898690600,
       "name": "Real Madrid",
       "sourceId": "86",
-      "completed": 17
+      "completed": 18
     },
     {
       "id": 3542330727,
@@ -92,7 +92,7 @@
       "id": 3626330792,
       "name": "Deportivo A Coruña",
       "sourceId": "90",
-      "completed": 16
+      "completed": 17
     },
     {
       "id": 2721363159,
@@ -4753,8 +4753,35 @@
       ],
       "firstScorer": 137796659,
       "firstGoalStatus": "known"
+    },
+    {
+      "id": "401882763",
+      "date": "2026-12-20T20:00Z",
+      "home": 3626330792,
+      "away": 2898690600,
+      "hg": 0,
+      "ag": 3,
+      "goals": [
+        {
+          "team": 2898690600,
+          "minute": "20",
+          "bin": 1
+        },
+        {
+          "team": 2898690600,
+          "minute": "65",
+          "bin": 5
+        },
+        {
+          "team": 2898690600,
+          "minute": "78",
+          "bin": 6
+        }
+      ],
+      "firstScorer": 2898690600,
+      "firstGoalStatus": "known"
     }
   ],
-  "completedMatches": 170,
+  "completedMatches": 171,
   "excluded": []
 }

@@ -1,7 +1,7 @@
 {
   "league": "esp-la-liga",
   "season": 2026,
-  "fetchedAt": "2026-12-20T20:29:23.239236+00:00",
+  "fetchedAt": "2026-12-21T00:16:36.237757+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_La_Liga",
   "license": "CC BY-SA 4.0",
   "source": "Wikipédia — colaboradores do artigo",
@@ -20,9 +20,9 @@
     {
       "id": 2898690600,
       "name": "Real Madrid",
-      "points": 40,
-      "played": 17,
-      "goalsFor": 44,
+      "points": 43,
+      "played": 18,
+      "goalsFor": 47,
       "goalsAgainst": 14,
       "position": 2,
       "sourceId": "86"
@@ -131,9 +131,9 @@
       "id": 3626330792,
       "name": "Deportivo A Coruña",
       "points": 19,
-      "played": 16,
+      "played": 17,
       "goalsFor": 20,
-      "goalsAgainst": 24,
+      "goalsAgainst": 27,
       "position": 13,
       "sourceId": "90"
     },
