@@ -1,7 +1,7 @@
 {
   "league": "esp-la-liga",
   "season": 2026,
-  "fetchedAt": "2026-12-21T16:43:13.128632+00:00",
+  "fetchedAt": "2026-12-21T23:28:56.752556+00:00",
   "sourceUrl": "https://www.espn.com/soccer/league/_/name/esp.1",
   "license": "CC BY-SA 4.0",
   "source": "ESPN + Wikipedia",
@@ -38,12 +38,18 @@
       "id": 3843095170,
       "name": "Real Betis",
       "sourceId": "244",
-      "completed": 16
+      "completed": 17
     },
     {
       "id": 1563710680,
       "name": "Sevilla",
       "sourceId": "243",
+      "completed": 17
+    },
+    {
+      "id": 3327815286,
+      "name": "Athletic Bilbao",
+      "sourceId": "93",
       "completed": 17
     },
     {
@@ -57,12 +63,6 @@
       "name": "Real Sociedad",
       "sourceId": "89",
       "completed": 18
-    },
-    {
-      "id": 3327815286,
-      "name": "Athletic Bilbao",
-      "sourceId": "93",
-      "completed": 16
     },
     {
       "id": 137796659,
@@ -4780,8 +4780,35 @@
       ],
       "firstScorer": 2898690600,
       "firstGoalStatus": "known"
+    },
+    {
+      "id": "401882765",
+      "date": "2026-12-21T20:00Z",
+      "home": 3327815286,
+      "away": 3843095170,
+      "hg": 2,
+      "ag": 1,
+      "goals": [
+        {
+          "team": 3843095170,
+          "minute": "10",
+          "bin": 0
+        },
+        {
+          "team": 3327815286,
+          "minute": "49",
+          "bin": 4
+        },
+        {
+          "team": 3327815286,
+          "minute": "66",
+          "bin": 5
+        }
+      ],
+      "firstScorer": 3843095170,
+      "firstGoalStatus": "known"
     }
   ],
-  "completedMatches": 171,
+  "completedMatches": 172,
   "excluded": []
 }

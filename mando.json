@@ -1,7 +1,7 @@
 {
   "league": "esp-la-liga",
   "season": 2026,
-  "fetchedAt": "2026-12-21T16:43:13.128632+00:00",
+  "fetchedAt": "2026-12-21T23:28:56.752556+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_La_Liga",
   "license": "CC BY-SA 4.0",
   "teams": [
@@ -84,13 +84,13 @@
         "goalsAgainst": 10
       },
       "away": {
-        "played": 8,
+        "played": 9,
         "points": 15,
         "wins": 4,
         "draws": 3,
-        "losses": 1,
-        "goalsFor": 15,
-        "goalsAgainst": 13
+        "losses": 2,
+        "goalsFor": 16,
+        "goalsAgainst": 15
       }
     },
     {
@@ -113,6 +113,28 @@
         "losses": 2,
         "goalsFor": 14,
         "goalsAgainst": 14
+      }
+    },
+    {
+      "id": 3327815286,
+      "name": "Athletic Bilbao",
+      "home": {
+        "played": 9,
+        "points": 15,
+        "wins": 4,
+        "draws": 3,
+        "losses": 2,
+        "goalsFor": 14,
+        "goalsAgainst": 8
+      },
+      "away": {
+        "played": 8,
+        "points": 12,
+        "wins": 3,
+        "draws": 3,
+        "losses": 2,
+        "goalsFor": 14,
+        "goalsAgainst": 10
       }
     },
     {
@@ -157,28 +179,6 @@
         "losses": 6,
         "goalsFor": 16,
         "goalsAgainst": 22
-      }
-    },
-    {
-      "id": 3327815286,
-      "name": "Athletic Bilbao",
-      "home": {
-        "played": 8,
-        "points": 12,
-        "wins": 3,
-        "draws": 3,
-        "losses": 2,
-        "goalsFor": 12,
-        "goalsAgainst": 7
-      },
-      "away": {
-        "played": 8,
-        "points": 12,
-        "wins": 3,
-        "draws": 3,
-        "losses": 2,
-        "goalsFor": 14,
-        "goalsAgainst": 10
       }
     },
     {
